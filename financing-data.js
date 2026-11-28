@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-11-27 22:32",
- "total": 1138,
+ "updated": "2026-11-28 21:36",
+ "total": 1141,
  "industries": [
   "产业升级",
   "企业服务",
@@ -108,6 +108,20 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "1679716855075589",
+   "date": "2026-11-26",
+   "name": "航顺芯片",
+   "desc": "AIoT多核异构芯片研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "F轮",
+   "amount": "亿级人民币",
+   "investors": "工银投资、中国银行、中国农业银行、招商银行、宁波银行",
+   "url": "https://pitchhub.36kr.com/project/1679716855075589",
+   "province": "广东省"
+  },
+  {
    "id": "2200591099309185",
    "date": "2026-11-26",
    "name": "粒影生物",
@@ -162,6 +176,20 @@ window.__FINANCING_DATA__ = {
    "investors": "统联精密、意如图真",
    "url": "https://pitchhub.36kr.com/project/4086325193071872",
    "province": "广东省"
+  },
+  {
+   "id": "1818762261155973",
+   "date": "2026-11-25",
+   "name": "科赛新材料",
+   "desc": "聚四氟乙烯生产商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "并购/合并",
+   "amount": "2.32亿人民币",
+   "investors": "国禾投资",
+   "url": "https://pitchhub.36kr.com/project/1818762261155973",
+   "province": "浙江省"
   },
   {
    "id": "1818824138920066",
@@ -348,6 +376,20 @@ window.__FINANCING_DATA__ = {
    "investors": "公开发行",
    "url": "https://pitchhub.36kr.com/project/1678294864737287",
    "province": "北京市"
+  },
+  {
+   "id": "2093458255661955",
+   "date": "2026-11-22",
+   "name": "华仪宁创",
+   "desc": "智能生命健康检测专用质谱仪生产商",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "温润投资",
+   "url": "https://pitchhub.36kr.com/project/2093458255661955",
+   "province": "浙江省"
   },
   {
    "id": "1818823651479685",
