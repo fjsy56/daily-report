@@ -1,5 +1,5 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "tech": [
     {
       "title": "大厂的应届生名额，正在先让给 AI 预算",
@@ -34,39 +34,47 @@ window.__NEWS_DATA__ = {
       "cat": "tech"
     },
     {
-      "title": "好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI",
-      "url": "http://www.geekpark.net/news/374536",
-      "excerpt": "作者｜Lilyann 编辑｜靖宇 网上冲浪这么多年，你一定有过这样的经历：想取消一项自动续费，却怎么都找不到入口；明明是商家多扣了钱，申请退款却要层层转接；为了几十块钱，和客服解释半个小时，最后听到一句「非常抱歉，暂时无法为您处理」。 钱不一定很多，但就是咽不",
-      "src": "极客公园",
-      "tag": "行业动态",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "excerpt": "",
+      "src": "量子位",
+      "tag": "腾讯",
       "cat": "tech"
     },
     {
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "excerpt": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "excerpt": "",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "excerpt": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "excerpt": "让安全训练持续获得新的挑战与反馈",
       "src": "量子位",
-      "tag": "行业动态",
+      "tag": "AI安全",
       "cat": "tech"
     },
     {
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
-      "excerpt": "淡泊名利，实至名归🎉",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "excerpt": "怕是要被Claude给搅黄了",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     }
   ],
   "app": [
+    {
+      "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+      "url": "http://www.geekpark.net/news/374627",
+      "excerpt": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（1",
+      "src": "极客公园",
+      "tag": "谷歌",
+      "cat": "app"
+    },
     {
       "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
       "url": "http://www.geekpark.net/news/374621",
@@ -76,25 +84,17 @@ window.__NEWS_DATA__ = {
       "cat": "app"
     },
     {
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "excerpt": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "excerpt": "",
       "src": "量子位",
       "tag": "具身智能",
       "cat": "app"
     },
     {
-      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-      "url": "https://www.qbitai.com/2026/11/513211.html",
-      "excerpt": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
-      "src": "量子位",
-      "tag": "大模型",
-      "cat": "app"
-    },
-    {
-      "title": "游戏党痛点问题解决！QQ 鸿蒙版 App 新增支持添加未登录的账号用于三方应用登入",
-      "url": "https://www.ithome.com/1/033/997.htm",
-      "excerpt": "IT之家 11 月 28 日消息，QQ 鸿蒙版 App 已于 11 月 20 日在华为应用市场（App Gallery）开启 9.2.90 (3680) 版本邀测升级（需收到短信通知后点击链接跳转安装）。IT之家实测，在该版本中，QQ 鸿蒙版新增一项新特性解决",
+      "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
+      "url": "https://www.ithome.com/1/034/213.htm",
+      "excerpt": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车",
       "src": "IT之家",
       "tag": "华为",
       "cat": "app"
@@ -102,33 +102,33 @@ window.__NEWS_DATA__ = {
   ],
   "enterprise": [
     {
-      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-      "url": "https://www.qbitai.com/2026/11/513194.html",
-      "excerpt": "企业需要有用的 AI",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "excerpt": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
       "src": "量子位",
-      "tag": "腾讯",
+      "tag": "行业动态",
       "cat": "enterprise"
     },
     {
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "excerpt": "网页App双端亮出聊天账单",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "excerpt": "马斯克：亟需反内鬼机制",
       "src": "量子位",
-      "tag": "DeepSeek",
+      "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "excerpt": "地图能随时修，记忆能跨任务用",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "excerpt": "这两天转投Gemini的有福了！",
       "src": "量子位",
-      "tag": "具身智能",
+      "tag": "谷歌",
       "cat": "tech"
     },
     {
-      "title": "《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素",
-      "url": "https://www.ithome.com/1/033/986.htm",
-      "excerpt": "IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引发全网热议。冯骥表示，最让自己",
+      "title": "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
+      "url": "https://www.ithome.com/1/034/215.htm",
+      "excerpt": "IT之家 11 月 29 日消息，据 Tom's Hardware 报道，ZeroPage Homebrew 主持人詹姆斯 · 厄尔 · 奥布莱恩（James Earl O’Brien）发布的帖文显示，第九届年度雅达利自制游戏奖（Atari Homebrew ",
       "src": "IT之家",
       "tag": "行业动态",
       "cat": "tech"
@@ -144,20 +144,20 @@ window.__NEWS_DATA__ = {
       "时代「升值」"
     ],
     "app": [
+      "FSD",
+      "GTA",
+      "谷歌改版",
+      "马斯克",
       "AI",
-      "OpenAI",
-      "iPhone",
-      "硬件竞争白热化",
-      "反诉苹果窃密",
-      "量产再度推迟"
+      "OpenAI"
     ],
     "enterprise": [
       "AI",
-      "钛动科技",
-      "DeepSeek",
-      "APP",
-      "网友",
-      "要收费了"
+      "Claude",
+      "刚刚",
+      "Tibo",
+      "Gemini",
+      "Neon"
     ]
   },
   "hotwords": [
@@ -166,11 +166,31 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
-      "w": "iPhone",
-      "wt": 0.5
+      "w": "Claude",
+      "wt": 0.48
+    },
+    {
+      "w": "FSD",
+      "wt": 0.42
+    },
+    {
+      "w": "GTA",
+      "wt": 0.42
+    },
+    {
+      "w": "谷歌改版",
+      "wt": 0.42
+    },
+    {
+      "w": "马斯克",
+      "wt": 0.42
     },
     {
       "w": "OpenAI",
+      "wt": 0.42
+    },
+    {
+      "w": "iPhone",
       "wt": 0.42
     },
     {
@@ -219,26 +239,6 @@ window.__NEWS_DATA__ = {
     },
     {
       "w": "SpaceX",
-      "wt": 0.42
-    },
-    {
-      "w": "智谱辟谣",
-      "wt": 0.42
-    },
-    {
-      "w": "延期",
-      "wt": 0.42
-    },
-    {
-      "w": "特斯拉和",
-      "wt": 0.42
-    },
-    {
-      "w": "冲刺年底合并",
-      "wt": 0.42
-    },
-    {
-      "w": "覆盖",
       "wt": 0.42
     }
   ],
