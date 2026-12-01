@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-01 01:19",
- "total": 1148,
+ "updated": "2026-12-01 18:47",
+ "total": 1157,
  "industries": [
   "产业升级",
   "企业服务",
@@ -108,6 +108,64 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "1679727468450565",
+   "date": "2026-11-30",
+   "name": "英集动力",
+   "desc": "智慧能源系统研发商",
+   "industry": [
+    "产业升级",
+    "能源环保"
+   ],
+   "round": "C轮",
+   "amount": "数亿人民币",
+   "investors": "鼎晖投资、京能基金、北创投",
+   "url": "https://pitchhub.36kr.com/project/1679727468450565",
+   "province": "浙江省"
+  },
+  {
+   "id": "4034342781297801",
+   "date": "2026-11-29",
+   "name": "新石器",
+   "desc": "自研L4无人配送车，落地城配物流商业化场景",
+   "industry": [
+    "汽车出行",
+    "前沿技术"
+   ],
+   "round": "战略融资",
+   "amount": "未透露",
+   "investors": "漱玉平民",
+   "url": "https://pitchhub.36kr.com/project/4034342781297801",
+   "province": "北京市"
+  },
+  {
+   "id": "2329202270953472",
+   "date": "2026-11-29",
+   "name": "德玛克精工",
+   "desc": "高端零部件供应商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "C+轮",
+   "amount": "超亿人民币",
+   "investors": "杭州资本、浙商资本",
+   "url": "https://pitchhub.36kr.com/project/2329202270953472",
+   "province": "浙江省"
+  },
+  {
+   "id": "1958591946019840",
+   "date": "2026-11-29",
+   "name": "沛塬电子",
+   "desc": "高性能模块化电源系统研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B++轮",
+   "amount": "未透露",
+   "investors": "腾讯投资",
+   "url": "https://pitchhub.36kr.com/project/1958591946019840",
+   "province": "上海市"
+  },
+  {
    "id": "3313814253090056",
    "date": "2026-11-28",
    "name": "影微创新",
@@ -120,6 +178,20 @@ window.__FINANCING_DATA__ = {
    "investors": "诚通深改、苏创投、亦庄国投、建投投资、梁溪科技城创投、洪泰基金、泰达科投、深创投、锡创投、无锡高新投、弘毅投资",
    "url": "https://pitchhub.36kr.com/project/3313814253090056",
    "province": "江苏省"
+  },
+  {
+   "id": "2144455145194757",
+   "date": "2026-11-26",
+   "name": "艾艾精工",
+   "desc": "轻型工业输送带制造商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "股权融资",
+   "amount": "3.6022亿人民币",
+   "investors": "上海誉升同风金属材料科技有限公司",
+   "url": "https://pitchhub.36kr.com/project/2144455145194757",
+   "province": "上海市"
   },
   {
    "id": "1679716855075589",
@@ -190,6 +262,20 @@ window.__FINANCING_DATA__ = {
    "investors": "统联精密、意如图真",
    "url": "https://pitchhub.36kr.com/project/4086325193071872",
    "province": "广东省"
+  },
+  {
+   "id": "2011460754785538",
+   "date": "2026-11-25",
+   "name": "领慧立芯",
+   "desc": "高性能模拟及混合信号芯片研发设计商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "亦庄国际科技创新私募基金、茵联资本、峰毅远达基金、钧犀资本、知风之自基金",
+   "url": "https://pitchhub.36kr.com/project/2011460754785538",
+   "province": "江苏省"
   },
   {
    "id": "1678416408474624",
@@ -374,6 +460,50 @@ window.__FINANCING_DATA__ = {
    "investors": "谷雨嘉禾、深圳知真投资、汇芯投资、金桥基金、宁创投",
    "url": "https://pitchhub.36kr.com/project/1744025266199681",
    "province": "广东省"
+  },
+  {
+   "id": "2091439798404739",
+   "date": "2026-11-23",
+   "name": "阳光氢能科技",
+   "desc": "可再生能源电解水制氢技术的研究",
+   "industry": [
+    "产业升级",
+    "前沿技术"
+   ],
+   "round": "B++轮",
+   "amount": "未透露",
+   "investors": "合肥建投资本、蚌埠创投、卓璞资本、国和投资、联想创投、华安嘉业、合肥产投集团、国耀资本、合肥创新投资",
+   "url": "https://pitchhub.36kr.com/project/2091439798404739",
+   "province": "安徽省"
+  },
+  {
+   "id": "1818741716570241",
+   "date": "2026-11-23",
+   "name": "芯思维",
+   "desc": "数字/混合电路仿真解决方案提供商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "中新策源私募基金",
+   "url": "https://pitchhub.36kr.com/project/1818741716570241",
+   "province": "上海市"
+  },
+  {
+   "id": "3405822897993224",
+   "date": "2026-11-23",
+   "name": "诺瓦聚变",
+   "desc": "研发小型模块化聚变装置，探索新型清洁能源",
+   "industry": [
+    "前沿技术",
+    "能源环保"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "伟仕佳杰、新鼎资本、青岛城投集团、国中资本、厚纪资本、鸿富资产、泰尔股份、联想创投、中博聚力、一维创投、中科英智",
+   "url": "https://pitchhub.36kr.com/project/3405822897993224",
+   "province": "上海市"
   },
   {
    "id": "1818824126845061",
