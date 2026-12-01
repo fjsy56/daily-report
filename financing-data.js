@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-11-28 21:36",
- "total": 1141,
+ "updated": "2026-12-01 01:19",
+ "total": 1148,
  "industries": [
   "产业升级",
   "企业服务",
@@ -108,6 +108,20 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "3313814253090056",
+   "date": "2026-11-28",
+   "name": "影微创新",
+   "desc": "端侧AI芯片方案解决商",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "C轮",
+   "amount": "超10亿元人民币",
+   "investors": "诚通深改、苏创投、亦庄国投、建投投资、梁溪科技城创投、洪泰基金、泰达科投、深创投、锡创投、无锡高新投、弘毅投资",
+   "url": "https://pitchhub.36kr.com/project/3313814253090056",
+   "province": "江苏省"
+  },
+  {
    "id": "1679716855075589",
    "date": "2026-11-26",
    "name": "航顺芯片",
@@ -178,6 +192,49 @@ window.__FINANCING_DATA__ = {
    "province": "广东省"
   },
   {
+   "id": "1678416408474624",
+   "date": "2026-11-25",
+   "name": "幼师口袋",
+   "desc": "幼儿园教师教学资源分享平台",
+   "industry": [
+    "教育"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "寅嘉创投、中弘金控、宏银信息、个人投资者",
+   "url": "https://pitchhub.36kr.com/project/1678416408474624",
+   "province": "上海市"
+  },
+  {
+   "id": "2182880955210114",
+   "date": "2026-11-25",
+   "name": "汉邦联航激光",
+   "desc": "金属3D打印装备产销商",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "成都科创投集团、策源资本",
+   "url": "https://pitchhub.36kr.com/project/2182880955210114",
+   "province": "上海市"
+  },
+  {
+   "id": "2144452103914759",
+   "date": "2026-11-25",
+   "name": "华通互惠",
+   "desc": "保险行业新科技引擎与AI新业态领军者",
+   "industry": [
+    "企业服务",
+    "前沿技术"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "运市共襄（北京）财务顾问有限公司",
+   "url": "https://pitchhub.36kr.com/project/2144452103914759",
+   "province": "北京市"
+  },
+  {
    "id": "1818762261155973",
    "date": "2026-11-25",
    "name": "科赛新材料",
@@ -217,6 +274,48 @@ window.__FINANCING_DATA__ = {
    "amount": "数千万美元",
    "investors": "复健资本、老股东",
    "url": "https://pitchhub.36kr.com/project/1679637543342849",
+   "province": "上海市"
+  },
+  {
+   "id": "1817515565434756",
+   "date": "2026-11-24",
+   "name": "芯信安",
+   "desc": "独立第三方芯片测试运管服务提供商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "宁波通商基金、光大金控",
+   "url": "https://pitchhub.36kr.com/project/1817515565434756",
+   "province": "江苏省"
+  },
+  {
+   "id": "2011447574840580",
+   "date": "2026-11-24",
+   "name": "航瑞动力",
+   "desc": "航空发动机研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "甬商发展投资、国调基金、胡杨林资本、永鑫方舟、国虹投资、国元股投、华菱琨树、安徽创谷资本、山东高速、粤科母基金、粤科金融集团",
+   "url": "https://pitchhub.36kr.com/project/2011447574840580",
+   "province": "安徽省"
+  },
+  {
+   "id": "2945067235337476",
+   "date": "2026-11-24",
+   "name": "聿凡领光",
+   "desc": "卫星激光通信光传输链路解决方案提供商",
+   "industry": [
+    "通信/半导体"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "宏升投资、科学城创投、国耀资本",
+   "url": "https://pitchhub.36kr.com/project/2945067235337476",
    "province": "上海市"
   },
   {
