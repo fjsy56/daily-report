@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-01 18:47",
- "total": 1157,
+ "updated": "2026-12-02 15:31",
+ "total": 1168,
  "industries": [
   "产业升级",
   "企业服务",
@@ -108,6 +108,134 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "2144892706227459",
+   "date": "2026-12-01",
+   "name": "OceanBase",
+   "desc": "金融级分布式关系数据库提供商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "A轮",
+   "amount": "超40亿元人民币",
+   "investors": "君联资本、鼎晖投资、深创投、恒生电子、北京信息产业发展基金、北京市人工智能产业投资基金、中国电信投资、联想创投、中信证券、银河源汇、招融资本、蚂蚁集团",
+   "url": "https://pitchhub.36kr.com/project/2144892706227459",
+   "province": "北京市"
+  },
+  {
+   "id": "2073770610819332",
+   "date": "2026-12-01",
+   "name": "世纪德辰",
+   "desc": "数字通讯测试仪器开发服务商",
+   "industry": [
+    "智能硬件"
+   ],
+   "round": "天使轮",
+   "amount": "未透露",
+   "investors": "国有产业基金",
+   "url": "https://pitchhub.36kr.com/project/2073770610819332",
+   "province": "北京市"
+  },
+  {
+   "id": "1679706805277446",
+   "date": "2026-12-01",
+   "name": "联汇科技",
+   "desc": "数字音频技术研发及系统集成服务商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "E+轮",
+   "amount": "未透露",
+   "investors": "多家产业资本、专业投资机构",
+   "url": "https://pitchhub.36kr.com/project/1679706805277446",
+   "province": "浙江省"
+  },
+  {
+   "id": "2066640781066241",
+   "date": "2026-12-01",
+   "name": "上富电技",
+   "desc": "汽车辅助驾驶安全服务商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "战略融资",
+   "amount": "未透露",
+   "investors": "智元机器人",
+   "url": "https://pitchhub.36kr.com/project/2066640781066241",
+   "province": "广东省"
+  },
+  {
+   "id": "2228936046528520",
+   "date": "2026-12-01",
+   "name": "智元机器人",
+   "desc": "通用人形机器人提供商",
+   "industry": [
+    "前沿技术",
+    "智能硬件"
+   ],
+   "round": "战略融资",
+   "amount": "数十亿人民币",
+   "investors": "国泰海通、黄浦江资本、天壹资本、Optimas Capital、NH Capital、厚为资本、正大集团、华天资本、鱼跃科技、复星集团、海翼集团、山东发展投资集团、弘信电子、艾迪精密、中泰股份、永达汽车",
+   "url": "https://pitchhub.36kr.com/project/2228936046528520",
+   "province": "上海市"
+  },
+  {
+   "id": "2051882730351749",
+   "date": "2026-11-30",
+   "name": "奥普拓科技",
+   "desc": "工业互联网云平台服务商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "A+轮",
+   "amount": "数千万人民币",
+   "investors": "厦门火炬科技创新一期基金",
+   "url": "https://pitchhub.36kr.com/project/2051882730351749",
+   "province": "福建省"
+  },
+  {
+   "id": "1713116250270213",
+   "date": "2026-11-30",
+   "name": "天广实",
+   "desc": "差异化抗体药物研发商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "IPO",
+   "amount": "2.62亿人民币",
+   "investors": "公开发行",
+   "url": "https://pitchhub.36kr.com/project/1713116250270213",
+   "province": "北京市"
+  },
+  {
+   "id": "1679653050782469",
+   "date": "2026-11-30",
+   "name": "盈趣科技",
+   "desc": "民用物联网及工业互联网系统集成服务商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "定向增发",
+   "amount": "7.77亿人民币",
+   "investors": "恒健控股、财通基金、诺德基金、华泰资产、易米基金、汇添富资本、瑞银集团、轻盐创投、华夏基金、鹿秀投资、共同基金、个人投资者",
+   "url": "https://pitchhub.36kr.com/project/1679653050782469",
+   "province": "福建省"
+  },
+  {
+   "id": "4079738178117638",
+   "date": "2026-11-30",
+   "name": "太空起源",
+   "desc": "空天飞行器研发商",
+   "industry": [
+    "前沿技术",
+    "先进制造"
+   ],
+   "round": "种子+轮",
+   "amount": "数千万人民币",
+   "investors": "分享投资、天使基石、湾兴创投",
+   "url": "https://pitchhub.36kr.com/project/4079738178117638",
+   "province": "北京市"
+  },
+  {
    "id": "1679727468450565",
    "date": "2026-11-30",
    "name": "英集动力",
@@ -178,6 +306,20 @@ window.__FINANCING_DATA__ = {
    "investors": "诚通深改、苏创投、亦庄国投、建投投资、梁溪科技城创投、洪泰基金、泰达科投、深创投、锡创投、无锡高新投、弘毅投资",
    "url": "https://pitchhub.36kr.com/project/3313814253090056",
    "province": "江苏省"
+  },
+  {
+   "id": "2144909944325382",
+   "date": "2026-11-26",
+   "name": "奥佳软件",
+   "desc": "电子政务系统研发公司",
+   "industry": [
+    "工具软件"
+   ],
+   "round": "战略融资",
+   "amount": "4590万人民币",
+   "investors": "协创数据",
+   "url": "https://pitchhub.36kr.com/project/2144909944325382",
+   "province": "广东省"
   },
   {
    "id": "2144455145194757",
@@ -262,6 +404,20 @@ window.__FINANCING_DATA__ = {
    "investors": "统联精密、意如图真",
    "url": "https://pitchhub.36kr.com/project/4086325193071872",
    "province": "广东省"
+  },
+  {
+   "id": "2037858743638920",
+   "date": "2026-11-25",
+   "name": "神马尼龙",
+   "desc": "尼龙生产商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "C+轮",
+   "amount": "未透露",
+   "investors": "椿鹏基金",
+   "url": "https://pitchhub.36kr.com/project/2037858743638920",
+   "province": "河南省"
   },
   {
    "id": "2011460754785538",
