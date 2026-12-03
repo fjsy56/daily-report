@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-02 15:31",
- "total": 1168,
+ "updated": "2026-12-03 17:55",
+ "total": 1181,
  "industries": [
   "产业升级",
   "企业服务",
@@ -39,6 +39,7 @@ window.__FINANCING_DATA__ = {
   "B++轮",
   "B+轮",
   "B轮",
+  "C+++轮",
   "C++轮",
   "C+轮",
   "C轮",
@@ -107,6 +108,90 @@ window.__FINANCING_DATA__ = {
   "黑龙江省"
  ],
  "list": [
+  {
+   "id": "1998077188052614",
+   "date": "2026-12-02",
+   "name": "恩泰环保",
+   "desc": "水处理膜及元件研发生产商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "并购/合并",
+   "amount": "14.45亿人民币",
+   "investors": "Veolia威立雅",
+   "url": "https://pitchhub.36kr.com/project/1998077188052614",
+   "province": "江苏省"
+  },
+  {
+   "id": "3414318946629126",
+   "date": "2026-12-02",
+   "name": "Yeloworld乐橘",
+   "desc": "供应链物流及仓储平台化服务商",
+   "industry": [
+    "物流"
+   ],
+   "round": "C轮",
+   "amount": "数亿人民币",
+   "investors": "五粮液基金、德赛西威、上海、南京、合肥等地方国资平台",
+   "url": "https://pitchhub.36kr.com/project/3414318946629126",
+   "province": "上海市"
+  },
+  {
+   "id": "1678249670423560",
+   "date": "2026-12-02",
+   "name": "中科天塔",
+   "desc": "商业航天平台",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "A++轮",
+   "amount": "3亿人民币",
+   "investors": "建信投资、中银资产、西安财金、长安汇通、中信建投资本",
+   "url": "https://pitchhub.36kr.com/project/1678249670423560",
+   "province": "陕西省"
+  },
+  {
+   "id": "2144567810524421",
+   "date": "2026-12-01",
+   "name": "华飞数据",
+   "desc": "面向政府机关的数据服务商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "启源资本、东大资本",
+   "url": "https://pitchhub.36kr.com/project/2144567810524421",
+   "province": "江苏省"
+  },
+  {
+   "id": "2316603277379849",
+   "date": "2026-12-01",
+   "name": "泷蝶新能源",
+   "desc": "生活垃圾环保发电服务提供商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "并购/合并",
+   "amount": "未透露",
+   "investors": "泰达股份",
+   "url": "https://pitchhub.36kr.com/project/2316603277379849",
+   "province": "上海市"
+  },
+  {
+   "id": "2174154180050183",
+   "date": "2026-12-01",
+   "name": "元芯光电子",
+   "desc": "半导体激光器芯片研发商",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "C+++轮",
+   "amount": "未透露",
+   "investors": "国新基金",
+   "url": "https://pitchhub.36kr.com/project/2174154180050183",
+   "province": "浙江省"
+  },
   {
    "id": "2144892706227459",
    "date": "2026-12-01",
@@ -179,6 +264,48 @@ window.__FINANCING_DATA__ = {
    "province": "上海市"
   },
   {
+   "id": "4096629153652738",
+   "date": "2026-11-30",
+   "name": "创远信科",
+   "desc": "无线通信公司",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "定向增发",
+   "amount": "7.55亿人民币",
+   "investors": "远创电子、沙矢量创业空间服务合伙企业（有限合伙）、北斗七星投资、盟海投资、元藩投资、赛迦实业、湖南高新创投、个人投资者",
+   "url": "https://pitchhub.36kr.com/project/4096629153652738",
+   "province": "上海市"
+  },
+  {
+   "id": "1678457620280324",
+   "date": "2026-11-30",
+   "name": "挚途科技",
+   "desc": "智能车软硬件系统研发科技公司",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "战略融资",
+   "amount": "14.05亿人民币",
+   "investors": "一汽解放汽车、一汽产业基金、中寰卫星、罗思韦尔电气",
+   "url": "https://pitchhub.36kr.com/project/1678457620280324",
+   "province": "江苏省"
+  },
+  {
+   "id": "2021619307556104",
+   "date": "2026-11-30",
+   "name": "鱼快创领",
+   "desc": "商用车智能网联解决方案提供商",
+   "industry": [
+    "物联网/硬件"
+   ],
+   "round": "并购/合并",
+   "amount": "未透露",
+   "investors": "挚途科技",
+   "url": "https://pitchhub.36kr.com/project/2021619307556104",
+   "province": "江苏省"
+  },
+  {
    "id": "2051882730351749",
    "date": "2026-11-30",
    "name": "奥普拓科技",
@@ -249,6 +376,62 @@ window.__FINANCING_DATA__ = {
    "investors": "鼎晖投资、京能基金、北创投",
    "url": "https://pitchhub.36kr.com/project/1679727468450565",
    "province": "浙江省"
+  },
+  {
+   "id": "2170657558835977",
+   "date": "2026-11-29",
+   "name": "麦沄显示",
+   "desc": "Micro LED 显示技术公司",
+   "industry": [
+    "通信/半导体"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "厦金创新私募基金、厦门火炬集团、昆山工研院基金、漳龙集团",
+   "url": "https://pitchhub.36kr.com/project/2170657558835977",
+   "province": "江苏省"
+  },
+  {
+   "id": "2180554151021697",
+   "date": "2026-11-29",
+   "name": "闪焰回廊",
+   "desc": "手机游戏开发商",
+   "industry": [
+    "体育游戏"
+   ],
+   "round": "天使轮",
+   "amount": "未透露",
+   "investors": "游扳资本",
+   "url": "https://pitchhub.36kr.com/project/2180554151021697",
+   "province": "上海市"
+  },
+  {
+   "id": "4096628216946694",
+   "date": "2026-11-29",
+   "name": "广百展贸",
+   "desc": "物业经营管理公司",
+   "industry": [
+    "本地生活"
+   ],
+   "round": "并购/合并",
+   "amount": "10.67亿人民币",
+   "investors": "广百股份",
+   "url": "https://pitchhub.36kr.com/project/4096628216946694",
+   "province": "广东省"
+  },
+  {
+   "id": "2011463664895238",
+   "date": "2026-11-29",
+   "name": "亿微生物",
+   "desc": "生物及医药科技研发商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "天图投资、国元股投",
+   "url": "https://pitchhub.36kr.com/project/2011463664895238",
+   "province": "上海市"
   },
   {
    "id": "4034342781297801",
