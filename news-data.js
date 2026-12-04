@@ -1,6 +1,96 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "tech": [
+    {
+      "title": "十年后，这个“外挂”将帮你走路、跑步、爬山",
+      "url": "https://www.huxiu.com/article/4910880.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "NaturePortfolio",
+      "url": "https://www.huxiu.com/article/4910880.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "特朗普改口或撤回支持，黄仁勋15小时拷问妥协，东南亚算力中转站彻底落幕",
+      "url": "https://www.huxiu.com/article/4910878.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "颜宁最新回应Nature论文争议，通讯作者应付什么责任？",
+      "url": "https://www.huxiu.com/article/4910876.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "url": "http://www.geekpark.net/news/374873",
+      "excerpt": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将",
+      "src": "极客公园",
+      "tag": "DeepSeek",
+      "cat": "tech"
+    },
+    {
+      "title": "IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场",
+      "url": "http://www.geekpark.net/news/374871",
+      "excerpt": "点开这篇文章的朋友，先给自己鼓个掌！ 手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。 这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理好了这份参会指南。 ",
+      "src": "极客公园",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "url": "http://www.geekpark.net/news/374869",
+      "excerpt": "作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目",
+      "src": "极客公园",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "url": "http://www.geekpark.net/news/374844",
+      "excerpt": "作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。 过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的",
+      "src": "极客公园",
+      "tag": "行业动态",
+      "cat": "tech"
+    }
+  ],
+  "app": [
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
+      "excerpt": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "src": "量子位",
+      "tag": "Agent",
+      "cat": "app"
+    },
+    {
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "url": "https://www.qbitai.com/2026/12/514914.html",
+      "excerpt": "许华哲创业最新交卷",
+      "src": "量子位",
+      "tag": "具身智能",
+      "cat": "app"
+    },
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "url": "https://www.qbitai.com/2026/12/514888.html",
+      "excerpt": "让认知与“感知行动”高效协作",
+      "src": "量子位",
+      "tag": "腾讯",
+      "cat": "app"
+    },
     {
       "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
       "url": "http://www.geekpark.net/news/374816",
@@ -8,6 +98,16 @@ window.__NEWS_DATA__ = {
       "src": "极客公园",
       "tag": "DeepSeek",
       "cat": "tech"
+    }
+  ],
+  "enterprise": [
+    {
+      "title": "十年仇怨与一生的死敌：起底硅谷最邪乎的万亿巨头 Anthropic（三）",
+      "url": "https://www.huxiu.com/article/4910857.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
+      "cat": "enterprise"
     },
     {
       "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
@@ -18,137 +118,45 @@ window.__NEWS_DATA__ = {
       "cat": "tech"
     },
     {
-      "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
-      "url": "http://www.geekpark.net/news/374758",
-      "excerpt": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射",
-      "src": "极客公园",
-      "tag": "英伟达",
-      "cat": "tech"
-    },
-    {
-      "title": "1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线",
-      "url": "http://www.geekpark.net/news/374753",
-      "excerpt": "一个月前，我首次见到影石新一代运动相机 Ace Pro 3 时，产品经理的第一个演示动作，就让我吃了一惊： 他拿起相机，按住镜头外圈一转，直接把机身那块凸出的超广角镜头拧了下来。 要知道，从 GoPro 把相机绑上冲浪板那天起，超广角就一直长在运动相机的脸上。",
-      "src": "极客公园",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
-      "url": "http://www.geekpark.net/news/374752",
-      "excerpt": "在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。 11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型",
-      "src": "极客公园",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "excerpt": "万亿参数，2200 Token/s",
-      "src": "量子位",
-      "tag": "DeepSeek",
-      "cat": "tech"
-    },
-    {
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "url": "https://www.qbitai.com/2026/12/514391.html",
-      "excerpt": "12月9日，锁定MEET2027智能未来大会",
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "excerpt": "",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "excerpt": "明年要把72颗Rubin送进太空",
-      "src": "量子位",
-      "tag": "英伟达",
-      "cat": "tech"
-    }
-  ],
-  "app": [
-    {
-      "title": "机器人开始求签了，年轻人还想让它干点什么？",
-      "url": "http://www.geekpark.net/news/374784",
-      "excerpt": "具身智能正在从「少数人的玩具」，走向大众应用。作者｜Li Yuan编辑｜郑玄神明会眷顾机械臂吗？在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬",
-      "src": "极客公园",
-      "tag": "具身智能",
-      "cat": "app"
-    },
-    {
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "excerpt": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "src": "量子位",
-      "tag": "小米",
-      "cat": "app"
-    },
-    {
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "url": "https://www.qbitai.com/2026/12/514312.html",
-      "excerpt": "“造车不是主要瓶颈了”",
-      "src": "量子位",
-      "tag": "大模型",
-      "cat": "tech"
-    },
-    {
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "url": "https://www.qbitai.com/2026/12/514272.html",
-      "excerpt": "技术红利正在向建模之外的制作链条扩散。",
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "url": "https://www.qbitai.com/2026/12/514845.html",
+      "excerpt": "奇点真的存在",
       "src": "量子位",
       "tag": "行业动态",
-      "cat": "tech"
-    }
-  ],
-  "enterprise": [
-    {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "excerpt": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "src": "量子位",
-      "tag": "大模型",
-      "cat": "enterprise"
-    },
-    {
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "url": "https://www.qbitai.com/2026/12/514369.html",
-      "excerpt": "李斌：蔚来在国内还有翻倍空间",
-      "src": "量子位",
-      "tag": "融资",
-      "cat": "enterprise"
-    },
-    {
-      "title": "借助 Claude AI，超频玩家发现 RTX 3050 显卡 VBIOS 隐藏功耗墙并成功解锁",
-      "url": "https://www.ithome.com/1/036/160.htm",
-      "excerpt": "IT之家 12 月 3 日消息，超频玩家开始利用 AI 手段，突破传统工具的上限，实现显卡的进一步超频。IT之家注意到，知名超频玩家 SkatterBencher 当地时间 12 月 2 日发布视频称，借助 Claude AI，他找到了 RTX 30 系显卡 ",
-      "src": "IT之家",
-      "tag": "操作系统",
       "cat": "tech"
     }
   ],
   "overview": {
     "tech": [
       "AI",
-      "DeepSeek",
-      "极客早知道",
-      "维修零件短缺",
-      "设备破亿",
-      "SpaceX"
+      "十年后",
+      "跑步",
+      "爬山",
+      "NaturePortfolio",
+      "Nature"
     ],
     "app": [
-      "机器人开始求签了",
-      "DriveFoundry",
-      "小米想明白了什么",
-      "VLA",
-      "总共分几步"
+      "AICon",
+      "AI",
+      "Agent",
+      "北京",
+      "开幕在即",
+      "开始承担工作"
     ],
     "enterprise": [
-      "AI",
-      "OmAI",
+      "Anthropic",
+      "设备破亿",
       "Claude",
-      "RTX",
-      "VBIOS",
-      "借助"
+      "AI",
+      "顶级黑客认输"
     ]
   },
   "hotwords": [
@@ -158,80 +166,80 @@ window.__NEWS_DATA__ = {
     },
     {
       "w": "DeepSeek",
-      "wt": 0.59
+      "wt": 0.65
     },
     {
       "w": "极客早知道",
-      "wt": 0.59
+      "wt": 0.65
     },
     {
-      "w": "维修零件短缺",
-      "wt": 0.47
+      "w": "十年后",
+      "wt": 0.5
     },
     {
-      "w": "设备破亿",
-      "wt": 0.47
+      "w": "跑步",
+      "wt": 0.5
     },
     {
-      "w": "机器人开始求签了",
-      "wt": 0.47
+      "w": "爬山",
+      "wt": 0.5
     },
     {
-      "w": "SpaceX",
-      "wt": 0.47
+      "w": "NaturePortfolio",
+      "wt": 0.5
     },
     {
-      "w": "英伟达",
-      "wt": 0.47
+      "w": "Nature",
+      "wt": 0.5
     },
     {
-      "w": "站推出",
-      "wt": 0.47
+      "w": "Anthropic",
+      "wt": 0.5
     },
     {
-      "w": "开源先锋计划",
-      "wt": 0.47
+      "w": "MiniMax",
+      "wt": 0.5
     },
     {
-      "w": "亿级流量扶持",
-      "wt": 0.47
+      "w": "M4",
+      "wt": 0.5
     },
     {
-      "w": "颗镜头+",
-      "wt": 0.47
+      "w": "ChatGPT",
+      "wt": 0.5
     },
     {
-      "w": "个配件",
-      "wt": 0.47
+      "w": "旗舰模型发布",
+      "wt": 0.5
     },
     {
-      "w": "影石用两年时间",
-      "wt": 0.47
+      "w": "发布开源",
+      "wt": 0.5
     },
     {
-      "w": "互相猜忌的硅谷",
-      "wt": 0.47
+      "w": "风险管控文件",
+      "wt": 0.5
     },
     {
-      "w": "又一起给",
-      "wt": 0.47
+      "w": "周活用户超",
+      "wt": 0.5
     },
     {
-      "w": "刚刚",
-      "wt": 0.47
+      "w": "IF",
+      "wt": 0.5
     },
     {
-      "w": "OmAI",
-      "wt": 0.47
+      "w": "参会指南",
+      "wt": 0.5
     },
     {
-      "w": "不要错过",
-      "wt": 0.47
+      "w": "Coding",
+      "wt": 0.5
     },
     {
-      "w": "GTC",
-      "wt": 0.47
+      "w": "有多少企业",
+      "wt": 0.5
     }
   ],
-  "total": 15
+  "total": 16
 };
