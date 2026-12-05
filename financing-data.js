@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-03 17:55",
- "total": 1181,
+ "updated": "2026-12-05 19:08",
+ "total": 1193,
  "industries": [
   "产业升级",
   "企业服务",
@@ -108,6 +108,133 @@ window.__FINANCING_DATA__ = {
   "黑龙江省"
  ],
  "list": [
+  {
+   "id": "1679631754515206",
+   "date": "2026-12-03",
+   "name": "牧星智能",
+   "desc": "智能仓储整体解决方案提供者",
+   "industry": [
+    "物流"
+   ],
+   "round": "C轮",
+   "amount": "数亿人民币",
+   "investors": "园丰资本、苏创投、苏州国有资本",
+   "url": "https://pitchhub.36kr.com/project/1679631754515206",
+   "province": "江苏省"
+  },
+  {
+   "id": "1894667605105410",
+   "date": "2026-12-03",
+   "name": "德默特",
+   "desc": "专注于微藻基产品的研发、生产及销售",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "A轮",
+   "amount": "数千万人民币",
+   "investors": "国科创投、湖南财鑫集团",
+   "url": "https://pitchhub.36kr.com/project/1894667605105410",
+   "province": "广东省"
+  },
+  {
+   "id": "3986208253316742",
+   "date": "2026-12-03",
+   "name": "芯界光核",
+   "desc": "研发硅光芯片，向算力集群提供全光互联方案",
+   "industry": [
+    "前沿技术",
+    "通信/半导体"
+   ],
+   "round": "Pre-A轮",
+   "amount": "亿级人民币",
+   "investors": "华控基金、东方嘉富",
+   "url": "https://pitchhub.36kr.com/project/3986208253316742",
+   "province": "上海市"
+  },
+  {
+   "id": "3619579647980681",
+   "date": "2026-12-03",
+   "name": "谦贞数字",
+   "desc": "面向AGI时代，研究长期智能体的心智引擎",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "Pre-A轮",
+   "amount": "超千万人民币",
+   "investors": "电魂创投",
+   "url": "https://pitchhub.36kr.com/project/3619579647980681",
+   "province": "浙江省"
+  },
+  {
+   "id": "1678345868047361",
+   "date": "2026-12-03",
+   "name": "和其光电",
+   "desc": "光纤传感测量设备制造商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "C轮",
+   "amount": "5000万人民币",
+   "investors": "综改（西安）基金",
+   "url": "https://pitchhub.36kr.com/project/1678345868047361",
+   "province": "陕西省"
+  },
+  {
+   "id": "1817533282731905",
+   "date": "2026-12-02",
+   "name": "翱捷科技ASR",
+   "desc": "消费类电子芯片平台型公司",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "战略融资",
+   "amount": "10亿人民币",
+   "investors": "长鑫科技、万容基金",
+   "url": "https://pitchhub.36kr.com/project/1817533282731905",
+   "province": "上海市"
+  },
+  {
+   "id": "2317965679512065",
+   "date": "2026-12-02",
+   "name": "西部信托",
+   "desc": "信托机构",
+   "industry": [
+    "金融"
+   ],
+   "round": "E轮",
+   "amount": "未透露",
+   "investors": "宝钛股份",
+   "url": "https://pitchhub.36kr.com/project/2317965679512065",
+   "province": "陕西省"
+  },
+  {
+   "id": "2268347176192647",
+   "date": "2026-12-02",
+   "name": "泰山原浆啤酒",
+   "desc": "原浆啤酒品牌",
+   "industry": [
+    "消费电商"
+   ],
+   "round": "并购/合并",
+   "amount": "1.35亿人民币",
+   "investors": "品渥食品",
+   "url": "https://pitchhub.36kr.com/project/2268347176192647",
+   "province": "山东省"
+  },
+  {
+   "id": "2309826538408451",
+   "date": "2026-12-02",
+   "name": "北一半导体",
+   "desc": "半导体功率器件研发商",
+   "industry": [
+    "通信/半导体"
+   ],
+   "round": "C轮",
+   "amount": "超4亿人民币",
+   "investors": "多家新增知名机构",
+   "url": "https://pitchhub.36kr.com/project/2309826538408451",
+   "province": "广东省"
+  },
   {
    "id": "1998077188052614",
    "date": "2026-12-02",
@@ -264,6 +391,20 @@ window.__FINANCING_DATA__ = {
    "province": "上海市"
   },
   {
+   "id": "4099460481883912",
+   "date": "2026-11-30",
+   "name": "冰河物语",
+   "desc": "人工智能三维引擎供应商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "中南创投",
+   "url": "https://pitchhub.36kr.com/project/4099460481883912",
+   "province": "江苏省"
+  },
+  {
    "id": "4096629153652738",
    "date": "2026-11-30",
    "name": "创远信科",
@@ -378,6 +519,20 @@ window.__FINANCING_DATA__ = {
    "province": "浙江省"
   },
   {
+   "id": "4099460616363782",
+   "date": "2026-11-29",
+   "name": "东方证券",
+   "desc": "一站式股票交易与理财平台",
+   "industry": [
+    "金融"
+   ],
+   "round": "定向增发",
+   "amount": "235.50亿人民币",
+   "investors": "上海城投、上国投资产、上海国际集团、百联股份、国泰海通",
+   "url": "https://pitchhub.36kr.com/project/4099460616363782",
+   "province": "上海市"
+  },
+  {
    "id": "2170657558835977",
    "date": "2026-11-29",
    "name": "麦沄显示",
@@ -489,6 +644,20 @@ window.__FINANCING_DATA__ = {
    "investors": "诚通深改、苏创投、亦庄国投、建投投资、梁溪科技城创投、洪泰基金、泰达科投、深创投、锡创投、无锡高新投、弘毅投资",
    "url": "https://pitchhub.36kr.com/project/3313814253090056",
    "province": "江苏省"
+  },
+  {
+   "id": "2302715275610882",
+   "date": "2026-11-26",
+   "name": "合肥动量守恒",
+   "desc": "PEM/AEM/CO2RR电解槽核心材料与器件供应商",
+   "industry": [
+    "能源环保"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "当看同创基金",
+   "url": "https://pitchhub.36kr.com/project/2302715275610882",
+   "province": "安徽省"
   },
   {
    "id": "2144909944325382",
