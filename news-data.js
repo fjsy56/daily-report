@@ -1,38 +1,6 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "tech": [
-    {
-      "title": "十年后，这个“外挂”将帮你走路、跑步、爬山",
-      "url": "https://www.huxiu.com/article/4910880.html",
-      "excerpt": "",
-      "src": "虎嗅",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "NaturePortfolio",
-      "url": "https://www.huxiu.com/article/4910880.html",
-      "excerpt": "",
-      "src": "虎嗅",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "特朗普改口或撤回支持，黄仁勋15小时拷问妥协，东南亚算力中转站彻底落幕",
-      "url": "https://www.huxiu.com/article/4910878.html",
-      "excerpt": "",
-      "src": "虎嗅",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "颜宁最新回应Nature论文争议，通讯作者应付什么责任？",
-      "url": "https://www.huxiu.com/article/4910876.html",
-      "excerpt": "",
-      "src": "虎嗅",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
     {
       "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
       "url": "http://www.geekpark.net/news/374873",
@@ -50,113 +18,154 @@ window.__NEWS_DATA__ = {
       "cat": "tech"
     },
     {
-      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
-      "url": "http://www.geekpark.net/news/374869",
-      "excerpt": "作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目",
-      "src": "极客公园",
-      "tag": "行业动态",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "excerpt": "循环放进编码器，真的更有用吗？",
+      "src": "量子位",
+      "tag": "DeepSeek",
       "cat": "tech"
     },
     {
-      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
-      "url": "http://www.geekpark.net/news/374844",
-      "excerpt": "作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。 过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的",
-      "src": "极客公园",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "excerpt": "Anthropic公开历代Claude训练底牌",
+      "src": "量子位",
+      "tag": "操作系统",
+      "cat": "tech"
+    },
+    {
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "excerpt": "1999年，Agent就得有记忆了",
+      "src": "量子位",
+      "tag": "Agent",
+      "cat": "tech"
+    },
+    {
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "excerpt": "两条技术路线，寻找四维空间的反例",
+      "src": "量子位",
+      "tag": "OpenAI",
+      "cat": "tech"
+    },
+    {
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "excerpt": "MiniCPM5-15B-A2.5B，了解一下~",
+      "src": "量子位",
+      "tag": "大模型",
+      "cat": "tech"
+    },
+    {
+      "title": "最新研究：失眠怕不是缺维D了",
+      "url": "https://www.qbitai.com/2026/12/515422.html",
+      "excerpt": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     }
   ],
   "app": [
     {
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "url": "https://www.qbitai.com/2026/12/514926.html",
-      "excerpt": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-      "src": "量子位",
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "url": "http://www.geekpark.net/news/374937",
+      "excerpt": "作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。 在当时看来，这两项服务做了一项突破性的尝试：",
+      "src": "极客公园",
       "tag": "Agent",
       "cat": "app"
     },
     {
-      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-      "url": "https://www.qbitai.com/2026/12/514914.html",
-      "excerpt": "许华哲创业最新交卷",
+      "title": "用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布",
+      "url": "http://www.geekpark.net/news/374936",
+      "excerpt": "排序按照拼音/英文首字母顺序 过去几年，科技圈最大的变化，不是某个产品或某项技术，而是大家创新的方式变了。 到 2026 年，AI 早就不只是一项技术。一个产品最后长成什么样，一家公司怎么分工、协作，甚至怎么拍板，都得先问问 AI。 AI 进了写字楼，也进了车",
+      "src": "极客公园",
+      "tag": "行业动态",
+      "cat": "app"
+    },
+    {
+      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "url": "http://www.geekpark.net/news/374935",
+      "excerpt": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 ",
+      "src": "极客公园",
+      "tag": "字节",
+      "cat": "app"
+    },
+    {
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "url": "http://www.geekpark.net/news/374930",
+      "excerpt": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车",
+      "src": "极客公园",
+      "tag": "字节",
+      "cat": "app"
+    },
+    {
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "excerpt": "机器的身体可以被丢进火炉，但本事得留下来。",
       "src": "量子位",
       "tag": "具身智能",
       "cat": "app"
     },
     {
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-      "url": "https://www.qbitai.com/2026/12/514888.html",
-      "excerpt": "让认知与“感知行动”高效协作",
-      "src": "量子位",
-      "tag": "腾讯",
+      "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+      "url": "https://www.ithome.com/1/037/527.htm",
+      "excerpt": "IT之家 12 月 5 日消息，12 月 4 日，抖音生活服务更新《抖音生活服务 AIGC 创作规范》，明确 AI 标识、素材授权、营销真实性等要求。据规范正文，面向中国内地用户、使用 AIGC 或深度合成技术制作发布的内容，须通过平台的创作者声明功能，在显著",
+      "src": "IT之家",
+      "tag": "字节",
       "cat": "app"
-    },
-    {
-      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
-      "url": "http://www.geekpark.net/news/374816",
-      "excerpt": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 ",
-      "src": "极客公园",
-      "tag": "DeepSeek",
-      "cat": "tech"
     }
   ],
   "enterprise": [
     {
-      "title": "十年仇怨与一生的死敌：起底硅谷最邪乎的万亿巨头 Anthropic（三）",
-      "url": "https://www.huxiu.com/article/4910857.html",
-      "excerpt": "",
-      "src": "虎嗅",
-      "tag": "行业动态",
+      "title": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI",
+      "url": "https://www.ithome.com/1/037/535.htm",
+      "excerpt": "IT之家 12 月 5 日消息，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini Neon 模型“极其智能”。斯威尼表示，在使用该模型研究复杂数学问题时，AI 已经能够提出超出自己当前理解思",
+      "src": "IT之家",
+      "tag": "谷歌",
       "cat": "enterprise"
     },
     {
-      "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
-      "url": "http://www.geekpark.net/news/374815",
-      "excerpt": "作者｜陈方圆 编辑｜靖宇 破亿之后的新变化。 提起鸿蒙，很多人会先想到华为的技术攻坚。随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来。而当设备规模超过一亿台之后，这些参与者的投入有了哪些变化？ 目前，搭载鸿蒙的设备已超过一亿台，能用的应用和",
-      "src": "极客公园",
-      "tag": "华为",
-      "cat": "tech"
-    },
-    {
-      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-      "url": "https://www.qbitai.com/2026/12/514860.html",
-      "excerpt": "",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "excerpt": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-      "url": "https://www.qbitai.com/2026/12/514845.html",
-      "excerpt": "奇点真的存在",
-      "src": "量子位",
-      "tag": "行业动态",
+      "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+      "url": "https://www.ithome.com/1/037/528.htm",
+      "excerpt": "IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在多个编程领域已经超过自己。当地时间 11 月 30 日，他在个人博客发表了题为《AI is smarter ",
+      "src": "IT之家",
+      "tag": "DeepSeek",
       "cat": "tech"
     }
   ],
   "overview": {
     "tech": [
+      "DeepSeek",
       "AI",
-      "十年后",
-      "跑步",
-      "爬山",
-      "NaturePortfolio",
-      "Nature"
+      "刚刚",
+      "MiniMax",
+      "M4",
+      "ChatGPT"
     ],
     "app": [
-      "AICon",
       "AI",
       "Agent",
-      "北京",
-      "开幕在即",
-      "开始承担工作"
+      "年后",
+      "要开始为",
+      "重新做云",
+      "InnoForce"
     ],
     "enterprise": [
-      "Anthropic",
-      "设备破亿",
-      "Claude",
       "AI",
-      "顶级黑客认输"
+      "Epic",
+      "CEO",
+      "Gemini",
+      "Neon",
+      "斯威尼盛赞谷歌"
     ]
   },
   "hotwords": [
@@ -165,81 +174,81 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
+      "w": "Agent",
+      "wt": 0.61
+    },
+    {
       "w": "DeepSeek",
-      "wt": 0.65
+      "wt": 0.61
     },
     {
       "w": "极客早知道",
-      "wt": 0.65
+      "wt": 0.52
     },
     {
-      "w": "十年后",
-      "wt": 0.5
+      "w": "Claude",
+      "wt": 0.52
     },
     {
-      "w": "跑步",
-      "wt": 0.5
+      "w": "刚刚",
+      "wt": 0.52
     },
     {
-      "w": "爬山",
-      "wt": 0.5
+      "w": "年后",
+      "wt": 0.44
     },
     {
-      "w": "NaturePortfolio",
-      "wt": 0.5
+      "w": "要开始为",
+      "wt": 0.44
     },
     {
-      "w": "Nature",
-      "wt": 0.5
+      "w": "重新做云",
+      "wt": 0.44
     },
     {
-      "w": "Anthropic",
-      "wt": 0.5
+      "w": "InnoForce",
+      "wt": 0.44
     },
     {
-      "w": "MiniMax",
-      "wt": 0.5
+      "w": "用创新重估价值",
+      "wt": 0.44
     },
     {
-      "w": "M4",
-      "wt": 0.5
+      "w": "极客公园",
+      "wt": 0.44
     },
     {
-      "w": "ChatGPT",
-      "wt": 0.5
+      "w": "豆包工作",
+      "wt": 0.44
     },
     {
-      "w": "旗舰模型发布",
-      "wt": 0.5
+      "w": "同事发布",
+      "wt": 0.44
     },
     {
-      "w": "发布开源",
-      "wt": 0.5
+      "w": "进企业",
+      "wt": 0.44
     },
     {
-      "w": "风险管控文件",
-      "wt": 0.5
+      "w": "换了一种方式",
+      "wt": 0.44
     },
     {
-      "w": "周活用户超",
-      "wt": 0.5
+      "w": "FSD",
+      "wt": 0.44
     },
     {
-      "w": "IF",
-      "wt": 0.5
+      "w": "CLI",
+      "wt": 0.44
     },
     {
-      "w": "参会指南",
-      "wt": 0.5
+      "w": "传特斯拉",
+      "wt": 0.44
     },
     {
-      "w": "Coding",
-      "wt": 0.5
-    },
-    {
-      "w": "有多少企业",
-      "wt": 0.5
+      "w": "在华开推",
+      "wt": 0.44
     }
   ],
-  "total": 16
+  "total": 17
 };
