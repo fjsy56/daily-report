@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-05 19:08",
- "total": 1193,
+ "updated": "2026-12-07 23:39",
+ "total": 1194,
  "industries": [
   "产业升级",
   "企业服务",
@@ -108,6 +108,21 @@ window.__FINANCING_DATA__ = {
   "黑龙江省"
  ],
  "list": [
+  {
+   "id": "3076756822814345",
+   "date": "2026-12-04",
+   "name": "鹿明机器人",
+   "desc": "研发人形机器人及核心组件",
+   "industry": [
+    "前沿技术",
+    "物联网/硬件"
+   ],
+   "round": "Pre-B轮",
+   "amount": "数亿人民币",
+   "investors": "中泰资本、国联锡洲基金、柯力传感、盛堃投资、中国雄安集团",
+   "url": "https://pitchhub.36kr.com/project/3076756822814345",
+   "province": "广东省"
+  },
   {
    "id": "1679631754515206",
    "date": "2026-12-03",
