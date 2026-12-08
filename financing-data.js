@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-07 23:39",
- "total": 1194,
+ "updated": "2026-12-08 22:16",
+ "total": 1203,
  "industries": [
   "产业升级",
   "企业服务",
@@ -293,6 +293,34 @@ window.__FINANCING_DATA__ = {
    "province": "陕西省"
   },
   {
+   "id": "1817522598528899",
+   "date": "2026-12-01",
+   "name": "同驭汽车科技",
+   "desc": "汽车智能驾驶系统研发商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "长风汇信、北京绿色能源和低碳产业投资基金、顺创产投、北汽产投",
+   "url": "https://pitchhub.36kr.com/project/1817522598528899",
+   "province": "上海市"
+  },
+  {
+   "id": "2173606660963592",
+   "date": "2026-12-01",
+   "name": "集视科技",
+   "desc": "眼病治疗与防控整体解决方案提供商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "幂方健康基金",
+   "url": "https://pitchhub.36kr.com/project/2173606660963592",
+   "province": "江苏省"
+  },
+  {
    "id": "2144567810524421",
    "date": "2026-12-01",
    "name": "华飞数据",
@@ -404,6 +432,63 @@ window.__FINANCING_DATA__ = {
    "investors": "国泰海通、黄浦江资本、天壹资本、Optimas Capital、NH Capital、厚为资本、正大集团、华天资本、鱼跃科技、复星集团、海翼集团、山东发展投资集团、弘信电子、艾迪精密、中泰股份、永达汽车",
    "url": "https://pitchhub.36kr.com/project/2228936046528520",
    "province": "上海市"
+  },
+  {
+   "id": "1958451966070016",
+   "date": "2026-11-30",
+   "name": "道博新材",
+   "desc": "复合材料研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "贵州风投",
+   "url": "https://pitchhub.36kr.com/project/1958451966070016",
+   "province": "陕西省"
+  },
+  {
+   "id": "1678272345961481",
+   "date": "2026-11-30",
+   "name": "京创先进",
+   "desc": "半导体精密切割设备研发商",
+   "industry": [
+    "产业升级"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "经开瑞赢",
+   "url": "https://pitchhub.36kr.com/project/1678272345961481",
+   "province": "江苏省"
+  },
+  {
+   "id": "1678452958475268",
+   "date": "2026-11-30",
+   "name": "抒微智能",
+   "desc": "无人驾驶技术整体解决方案提供商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "邦盛资本",
+   "url": "https://pitchhub.36kr.com/project/1678452958475268",
+   "province": "江苏省"
+  },
+  {
+   "id": "1713091652086022",
+   "date": "2026-11-30",
+   "name": "靖安科技",
+   "desc": "城市安全智能科技\n",
+   "industry": [
+    "产业升级",
+    "前沿技术"
+   ],
+   "round": "A++轮",
+   "amount": "未透露",
+   "investors": "达风投资",
+   "url": "https://pitchhub.36kr.com/project/1713091652086022",
+   "province": "浙江省"
   },
   {
    "id": "4099460481883912",
@@ -532,6 +617,48 @@ window.__FINANCING_DATA__ = {
    "investors": "鼎晖投资、京能基金、北创投",
    "url": "https://pitchhub.36kr.com/project/1679727468450565",
    "province": "浙江省"
+  },
+  {
+   "id": "2144734620566788",
+   "date": "2026-11-29",
+   "name": "乐叶光伏",
+   "desc": "太阳能单晶电池及组件研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "陕西基金",
+   "url": "https://pitchhub.36kr.com/project/2144734620566788",
+   "province": "陕西省"
+  },
+  {
+   "id": "2002294462226566",
+   "date": "2026-11-29",
+   "name": "希肯医疗",
+   "desc": "医学诊断设备研制商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "安图生物",
+   "url": "https://pitchhub.36kr.com/project/2002294462226566",
+   "province": "江苏省"
+  },
+  {
+   "id": "1678541245117444",
+   "date": "2026-11-29",
+   "name": "海伯森",
+   "desc": "工业高精度传感器研发商",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "C+轮",
+   "amount": "未透露",
+   "investors": "美的资本",
+   "url": "https://pitchhub.36kr.com/project/1678541245117444",
+   "province": "广东省"
   },
   {
    "id": "4099460616363782",
