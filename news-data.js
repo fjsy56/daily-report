@@ -1,131 +1,108 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "tech": [
     {
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "url": "https://www.qbitai.com/2026/12/515849.html",
-      "excerpt": "20万用户验证、覆盖29省招录库",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "excerpt": "就在明天，不见不散！",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.qbitai.com/2026/12/515845.html",
-      "excerpt": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "excerpt": "守护从终端到边缘的核心数据资产",
       "src": "量子位",
-      "tag": "大模型",
+      "tag": "芯片",
       "cat": "tech"
     },
     {
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "url": "https://www.qbitai.com/2026/12/515814.html",
-      "excerpt": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "url": "https://www.qbitai.com/2026/12/515803.html",
-      "excerpt": "算力基础设施发展迎来基于RSI的第三次跃迁",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "excerpt": "87美元搓出复杂3D大作",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "就在周三！MEET2027就要来了！",
-      "url": "https://www.qbitai.com/2026/12/515731.html",
-      "excerpt": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "excerpt": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-      "url": "https://www.qbitai.com/2026/12/515687.html",
-      "excerpt": "奥特曼：我根本没派活",
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "url": "https://www.qbitai.com/2026/12/515904.html",
+      "excerpt": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
       "src": "量子位",
-      "tag": "Agent",
+      "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-      "url": "https://www.qbitai.com/2026/12/515669.html",
-      "excerpt": "模型、数据、训练框架都开源了",
+      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+      "url": "https://www.qbitai.com/2026/12/515899.html",
+      "excerpt": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
       "src": "量子位",
-      "tag": "大模型",
+      "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "5499 → 4019 元：苹果 iPad mini 8 国补再降，京东多重优惠再降价",
-      "url": "https://www.ithome.com/1/038/290.htm",
-      "excerpt": "苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用 A20 Pro 芯片，定价 5499 元起，今日京东国补后低至 4499 元。PLUS 会员 12 月 8 日 0 点、10 点、14 点、20 点 蹲点",
+      "title": "英特尔酷睿 Ultra 9 4950K 现身 Geekbench AI：28 核、基础频率 3.4GHz",
+      "url": "https://www.ithome.com/1/038/927.htm",
+      "excerpt": "IT之家 12 月 8 日消息，英特尔下一代桌面处理器酷睿 Ultra 9 4950K 现身 Geekbench 数据库。11 月 27 日的一条 Geekbench AI 跑分显示，这款处理器拥有 28 核（8P+16E+4LPE），基础频率为 3.40GH",
       "src": "IT之家",
-      "tag": "苹果",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "华为星芒刘赫：收到意见持续改进，OSTA O1 Pro 本月将迎版本升级含 30+ 优化点",
+      "url": "https://www.ithome.com/1/038/925.htm",
+      "excerpt": "IT之家 12 月 8 日消息，华为 OSTA 星芒品牌总经理刘赫刚刚发文，谈及了星芒品牌及 OSTA O1 Pro 手机的后续安排和规划。他还表示，收到每一条意见，持续改进，包括自己也要接着努力。大家好，星芒发布半个多月了。这段时间，不少朋友每天都在用小星芒",
+      "src": "IT之家",
+      "tag": "华为",
       "cat": "tech"
     }
   ],
   "app": [
     {
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "url": "https://www.qbitai.com/2026/12/515753.html",
-      "excerpt": "还有福利可以领取",
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "excerpt": "45秒直出、70个全模态参考",
+      "src": "量子位",
+      "tag": "阿里",
+      "cat": "app"
+    },
+    {
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "excerpt": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
       "src": "量子位",
       "tag": "大模型",
       "cat": "app"
-    },
-    {
-      "title": "小米手表 6 预热：支持连续手势操控、新增每日状态评估，12 月 10 日发布",
-      "url": "https://www.ithome.com/1/038/294.htm",
-      "excerpt": "IT之家 12 月 7 日消息，小米手表 6 将于 12 月 10 日晚 7 点发布，官方现已公布新品部分规格。据介绍，新品采用高端材质、先进工艺打造，包括航天级钛金属中框、人工蓝宝石玻璃，LIPO 封装工艺带来 1.46mm 超窄边。功能上，新品带来系统级交",
-      "src": "IT之家",
-      "tag": "小米",
-      "cat": "app"
-    },
-    {
-      "title": "SQLite 已发布最后一个纯人工编写版本，项目将引入 AI 协作",
-      "url": "https://www.ithome.com/1/038/289.htm",
-      "excerpt": "IT之家 12 月 7 日消息，SQLite 作者 Richard Hipp 上周接受 HackerNoon 专访时表示，2026 年 10 月 16 日发布的 SQLite 3.54.1，是最后一个纯人类编写的 SQLite，未来他们的开发工作将引入 AI ",
-      "src": "IT之家",
-      "tag": "行业动态",
-      "cat": "app"
     }
   ],
-  "enterprise": [
-    {
-      "title": "Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI",
-      "url": "https://www.ithome.com/1/038/295.htm",
-      "excerpt": "IT之家 12 月 7 日消息，据游戏媒体 MP1ST 今天报道，《堡垒之夜》游戏最新赛季引发玩家质疑，有玩家发现新赛季战斗通行证和 Barrier Bay 地图存在生成式 AI 的痕迹。随着批评声音不断，经常分享《堡垒之夜》相关新闻的 Fortnite Un",
-      "src": "IT之家",
-      "tag": "行业动态",
-      "cat": "enterprise"
-    }
-  ],
+  "enterprise": [],
   "overview": {
     "tech": [
-      "AI",
-      "评测",
       "MEET2027",
-      "就在周三",
-      "Agent",
-      "离谱"
+      "GPT-6.3",
+      "Sonnet",
+      "当算力狂奔",
+      "Ultra",
+      "Geekbench"
     ],
     "app": [
-      "小米手表",
-      "预热",
-      "支持连续手势操控",
-      "新增每日状态评估",
-      "日发布",
-      "SQLite"
-    ],
-    "enterprise": [
+      "HappyWan",
+      "SOTA",
+      "LibTV",
+      "OmAI",
       "AI",
-      "Epic",
-      "CEO",
-      "素材争议",
-      "我们全面拥抱"
-    ]
+      "VLX-Decide"
+    ],
+    "enterprise": []
   },
   "hotwords": [
     {
@@ -133,81 +110,81 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
-      "w": "评测",
-      "wt": 0.44
-    },
-    {
       "w": "MEET2027",
-      "wt": 0.44
+      "wt": 0.65
     },
     {
-      "w": "就在周三",
-      "wt": 0.44
+      "w": "GPT-6.3",
+      "wt": 0.65
     },
     {
-      "w": "Agent",
-      "wt": 0.44
+      "w": "Sonnet",
+      "wt": 0.65
     },
     {
-      "w": "离谱",
-      "wt": 0.44
+      "w": "当算力狂奔",
+      "wt": 0.65
     },
     {
-      "w": "Epic",
-      "wt": 0.44
+      "w": "HappyWan",
+      "wt": 0.65
     },
     {
-      "w": "CEO",
-      "wt": 0.44
+      "w": "SOTA",
+      "wt": 0.65
     },
     {
-      "w": "素材争议",
-      "wt": 0.44
+      "w": "LibTV",
+      "wt": 0.65
     },
     {
-      "w": "我们全面拥抱",
-      "wt": 0.44
+      "w": "OmAI",
+      "wt": 0.65
     },
     {
-      "w": "小米手表",
-      "wt": 0.44
+      "w": "VLX-Decide",
+      "wt": 0.65
     },
     {
-      "w": "预热",
-      "wt": 0.44
+      "w": "Ultra",
+      "wt": 0.65
     },
     {
-      "w": "支持连续手势操控",
-      "wt": 0.44
+      "w": "Geekbench",
+      "wt": 0.65
     },
     {
-      "w": "新增每日状态评估",
-      "wt": 0.44
+      "w": "GHz",
+      "wt": 0.65
     },
     {
-      "w": "日发布",
-      "wt": 0.44
+      "w": "英特尔酷睿",
+      "wt": 0.65
     },
     {
-      "w": "iPad",
-      "wt": 0.44
+      "w": "现身",
+      "wt": 0.65
     },
     {
-      "w": "mini",
-      "wt": 0.44
+      "w": "基础频率",
+      "wt": 0.65
     },
     {
-      "w": "苹果",
-      "wt": 0.44
+      "w": "OSTA",
+      "wt": 0.65
     },
     {
-      "w": "国补再降",
-      "wt": 0.44
+      "w": "O1",
+      "wt": 0.65
     },
     {
-      "w": "SQLite",
-      "wt": 0.44
+      "w": "Pro",
+      "wt": 0.65
+    },
+    {
+      "w": "华为星芒刘赫",
+      "wt": 0.65
     }
   ],
-  "total": 12
+  "total": 10
 };
