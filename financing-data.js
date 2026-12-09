@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-09 07:30",
- "total": 1211,
+ "updated": "2026-12-09 23:10",
+ "total": 1221,
  "industries": [
   "产业升级",
   "企业服务",
@@ -109,6 +109,90 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "1936029198537090",
+   "date": "2026-12-07",
+   "name": "云能魔方",
+   "desc": "分布式储能与智能电网系统产品研发商",
+   "industry": [
+    "产业升级"
+   ],
+   "round": "A轮",
+   "amount": "近亿人民币",
+   "investors": "锡创投、河南资本集团",
+   "url": "https://pitchhub.36kr.com/project/1936029198537090",
+   "province": "江苏省"
+  },
+  {
+   "id": "2073751612719363",
+   "date": "2026-12-07",
+   "name": "豪鹏国际",
+   "desc": "清洁能源解决方案供应商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "定向增发",
+   "amount": "8亿人民币",
+   "investors": "财通基金、恒健控股、诺德基金、大家资产、时代伯乐、轻盐创投、信达澳银基金、鹿秀投资",
+   "url": "https://pitchhub.36kr.com/project/2073751612719363",
+   "province": "广东省"
+  },
+  {
+   "id": "1678554927068166",
+   "date": "2026-12-07",
+   "name": "潞晨科技",
+   "desc": "大规模AI模型智能调度平台",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "OPPO、光环新网、中文在线",
+   "url": "https://pitchhub.36kr.com/project/1678554927068166",
+   "province": "北京市"
+  },
+  {
+   "id": "2002564342980483",
+   "date": "2026-12-06",
+   "name": "电控爱思开",
+   "desc": "锂离子电池组装供应商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "战略融资",
+   "amount": "3.36亿人民币",
+   "investors": "北汽产投",
+   "url": "https://pitchhub.36kr.com/project/2002564342980483",
+   "province": "北京市"
+  },
+  {
+   "id": "1818821922918532",
+   "date": "2026-12-06",
+   "name": "乘翎微电子",
+   "desc": "高性能电源管理芯片研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "并购/合并",
+   "amount": "1.07亿人民币",
+   "investors": "艾为电子",
+   "url": "https://pitchhub.36kr.com/project/1818821922918532",
+   "province": "安徽省"
+  },
+  {
+   "id": "1679792844313349",
+   "date": "2026-12-06",
+   "name": "金钻科技",
+   "desc": "半导体封装材料研发生产商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "并购/合并",
+   "amount": "3.57亿人民币",
+   "investors": "上海艾录",
+   "url": "https://pitchhub.36kr.com/project/1679792844313349",
+   "province": "江苏省"
+  },
+  {
    "id": "1678297181254659",
    "date": "2026-12-06",
    "name": "全和诚",
@@ -179,6 +263,48 @@ window.__FINANCING_DATA__ = {
    "investors": "中泰资本、国联锡洲基金、柯力传感、盛堃投资、中国雄安集团",
    "url": "https://pitchhub.36kr.com/project/3076756822814345",
    "province": "广东省"
+  },
+  {
+   "id": "2011471120221441",
+   "date": "2026-12-03",
+   "name": "立新能源",
+   "desc": "新能源企业",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "定向增发",
+   "amount": "18.29亿人民币",
+   "investors": "新疆能源集团、天山基金、诺德基金、财通基金、华安资管、汇添富资本、工银资本、建信投资、中国信达",
+   "url": "https://pitchhub.36kr.com/project/2011471120221441",
+   "province": "新疆维吾尔自治区"
+  },
+  {
+   "id": "1818775049621640",
+   "date": "2026-12-03",
+   "name": "天水天光半导体",
+   "desc": "半导体分立器件研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "宝鼎投资、中国船舶集团",
+   "url": "https://pitchhub.36kr.com/project/1818775049621640",
+   "province": "甘肃省"
+  },
+  {
+   "id": "2012741296539142",
+   "date": "2026-12-03",
+   "name": "江木智能",
+   "desc": "通信领域研发商",
+   "industry": [
+    "智能硬件"
+   ],
+   "round": "并购/合并",
+   "amount": "4.68亿人民币",
+   "investors": "快意电梯",
+   "url": "https://pitchhub.36kr.com/project/2012741296539142",
+   "province": "上海市"
   },
   {
    "id": "2429678750654089",
@@ -404,6 +530,21 @@ window.__FINANCING_DATA__ = {
    "investors": "建信投资、中银资产、西安财金、长安汇通、中信建投资本",
    "url": "https://pitchhub.36kr.com/project/1678249670423560",
    "province": "陕西省"
+  },
+  {
+   "id": "2112674753828486",
+   "date": "2026-12-01",
+   "name": "光微科技",
+   "desc": "3D TOF芯片及视觉解决方案提供商",
+   "industry": [
+    "先进制造",
+    "通信/半导体"
+   ],
+   "round": "C+轮",
+   "amount": "未透露",
+   "investors": "合肥产投资本",
+   "url": "https://pitchhub.36kr.com/project/2112674753828486",
+   "province": "广东省"
   },
   {
    "id": "1817522598528899",
