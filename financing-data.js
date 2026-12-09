@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-08 22:16",
- "total": 1203,
+ "updated": "2026-12-09 07:30",
+ "total": 1211,
  "industries": [
   "产业升级",
   "企业服务",
@@ -109,6 +109,63 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "1678297181254659",
+   "date": "2026-12-06",
+   "name": "全和诚",
+   "desc": "小分子药和IVD原料CDMO平台",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "B轮",
+   "amount": "近亿人民币",
+   "investors": "林殿海知名战略投资方林殿海先生、中丽基管",
+   "url": "https://pitchhub.36kr.com/project/1678297181254659",
+   "province": "天津市"
+  },
+  {
+   "id": "4087777011359751",
+   "date": "2026-12-06",
+   "name": "PANE佩恩",
+   "desc": "国产复古德训鞋 / 设计师鞋履品牌",
+   "industry": [
+    "消费电商"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "HongShan红杉中国、真格基金",
+   "url": "https://pitchhub.36kr.com/project/4087777011359751",
+   "province": "上海市"
+  },
+  {
+   "id": "1998076661110401",
+   "date": "2026-12-06",
+   "name": "贝斯特新材料",
+   "desc": "吸音材料研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "IPO",
+   "amount": "2.50亿港元",
+   "investors": "公开发行",
+   "url": "https://pitchhub.36kr.com/project/1998076661110401",
+   "province": "江苏省"
+  },
+  {
+   "id": "4087783858855688",
+   "date": "2026-12-06",
+   "name": "袁记食品",
+   "desc": "餐饮连锁集团",
+   "industry": [
+    "消费电商",
+    "本地生活"
+   ],
+   "round": "IPO",
+   "amount": "3.99亿港元",
+   "investors": "公开发行",
+   "url": "https://pitchhub.36kr.com/project/4087783858855688",
+   "province": "广东省"
+  },
+  {
    "id": "3076756822814345",
    "date": "2026-12-04",
    "name": "鹿明机器人",
@@ -122,6 +179,34 @@ window.__FINANCING_DATA__ = {
    "investors": "中泰资本、国联锡洲基金、柯力传感、盛堃投资、中国雄安集团",
    "url": "https://pitchhub.36kr.com/project/3076756822814345",
    "province": "广东省"
+  },
+  {
+   "id": "2429678750654089",
+   "date": "2026-12-03",
+   "name": "肽盛生物",
+   "desc": "多结构创新实体多肽化合物库提供商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "A+轮",
+   "amount": "未透露",
+   "investors": "中山创投",
+   "url": "https://pitchhub.36kr.com/project/2429678750654089",
+   "province": "广东省"
+  },
+  {
+   "id": "4103700892425993",
+   "date": "2026-12-03",
+   "name": "有为图像",
+   "desc": "机器视觉技术创新企业",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "A+轮",
+   "amount": "未透露",
+   "investors": "宇杉资本、邦盛资本",
+   "url": "https://pitchhub.36kr.com/project/4103700892425993",
+   "province": "江苏省"
   },
   {
    "id": "1679631754515206",
@@ -193,6 +278,34 @@ window.__FINANCING_DATA__ = {
    "investors": "综改（西安）基金",
    "url": "https://pitchhub.36kr.com/project/1678345868047361",
    "province": "陕西省"
+  },
+  {
+   "id": "1679752600670982",
+   "date": "2026-12-02",
+   "name": "诺存",
+   "desc": "高密度闪存供应商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "诺玛投资",
+   "url": "https://pitchhub.36kr.com/project/1679752600670982",
+   "province": "江苏省"
+  },
+  {
+   "id": "2174048128285957",
+   "date": "2026-12-02",
+   "name": "芯越微电子",
+   "desc": "半导体材料生产商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "E轮",
+   "amount": "未透露",
+   "investors": "国耀资本",
+   "url": "https://pitchhub.36kr.com/project/2174048128285957",
+   "province": "浙江省"
   },
   {
    "id": "1817533282731905",
