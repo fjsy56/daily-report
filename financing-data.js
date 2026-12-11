@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-09 23:10",
- "total": 1221,
+ "updated": "2026-12-11 07:00",
+ "total": 1227,
  "industries": [
   "产业升级",
   "企业服务",
@@ -109,6 +109,62 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "4106536948588553",
+   "date": "2026-12-08",
+   "name": "邦泽电子",
+   "desc": "办公机具品牌商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "IPO",
+   "amount": "3.25亿人民币",
+   "investors": "公开发行",
+   "url": "https://pitchhub.36kr.com/project/4106536948588553",
+   "province": "广东省"
+  },
+  {
+   "id": "1679835093275394",
+   "date": "2026-12-08",
+   "name": "鼎康生物",
+   "desc": "生物制剂研发商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "Pre-IPO",
+   "amount": "超1亿美元",
+   "investors": "住友商事亚洲资本、Rezon Bio、大熊制药、光谷产业投资、长江资本、鼎信资本",
+   "url": "https://pitchhub.36kr.com/project/1679835093275394",
+   "province": "湖北省"
+  },
+  {
+   "id": "2192501690622595",
+   "date": "2026-12-08",
+   "name": "科益气体",
+   "desc": "工业气体供应商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "并购/合并",
+   "amount": "4.35亿人民币",
+   "investors": "法国液化空气集团",
+   "url": "https://pitchhub.36kr.com/project/2192501690622595",
+   "province": "河南省"
+  },
+  {
+   "id": "1958634906424321",
+   "date": "2026-12-07",
+   "name": "升达康",
+   "desc": "激光打码机生产商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "并购/合并",
+   "amount": "5.6亿人民币",
+   "investors": "深圳瑞捷",
+   "url": "https://pitchhub.36kr.com/project/1958634906424321",
+   "province": "广东省"
+  },
+  {
    "id": "1936029198537090",
    "date": "2026-12-07",
    "name": "云能魔方",
@@ -149,6 +205,34 @@ window.__FINANCING_DATA__ = {
    "investors": "OPPO、光环新网、中文在线",
    "url": "https://pitchhub.36kr.com/project/1678554927068166",
    "province": "北京市"
+  },
+  {
+   "id": "1958632083723270",
+   "date": "2026-12-06",
+   "name": "奇测科技",
+   "desc": "机器视觉系统集成服务商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "明德投资、雨韵和丰",
+   "url": "https://pitchhub.36kr.com/project/1958632083723270",
+   "province": "河南省"
+  },
+  {
+   "id": "2618510903545478",
+   "date": "2026-12-06",
+   "name": "域磐科技",
+   "desc": "汽车零部件生产商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "农银投资、毅达资本、万安科技、深创投、陆石投资",
+   "url": "https://pitchhub.36kr.com/project/2618510903545478",
+   "province": "天津市"
   },
   {
    "id": "2002564342980483",
