@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-11 07:00",
- "total": 1227,
+ "updated": "2026-12-12 00:15",
+ "total": 1242,
  "industries": [
   "产业升级",
   "企业服务",
@@ -109,6 +109,132 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "2436786129591939",
+   "date": "2026-12-09",
+   "name": "孟眸生物",
+   "desc": "退行性眼科疾病新药研发商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "Pre-A+轮",
+   "amount": "数千万人民币",
+   "investors": "远至资本、IDG资本、广州城发基金、中发领创",
+   "url": "https://pitchhub.36kr.com/project/2436786129591939",
+   "province": "四川省"
+  },
+  {
+   "id": "2343313857347968",
+   "date": "2026-12-09",
+   "name": "盘古机器人",
+   "desc": "全面智能制造解决方案提供商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "A轮",
+   "amount": "数千万元人民币",
+   "investors": "中信医疗基金",
+   "url": "https://pitchhub.36kr.com/project/2343313857347968",
+   "province": "山东省"
+  },
+  {
+   "id": "2310082737031424",
+   "date": "2026-12-09",
+   "name": "湄南高科",
+   "desc": "新型防水新材料研发制造商",
+   "industry": [
+    "能源环保"
+   ],
+   "round": "B轮",
+   "amount": "数千万人民币",
+   "investors": "陕西嘉宣、真芯云科技产业资本",
+   "url": "https://pitchhub.36kr.com/project/2310082737031424",
+   "province": "陕西省"
+  },
+  {
+   "id": "1678542585721862",
+   "date": "2026-12-09",
+   "name": "海得利兹",
+   "desc": "电池隔膜生产商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "A+轮",
+   "amount": "近亿人民币",
+   "investors": "北京绿色能源和低碳产业投资基金、江苏高投集团、黄海金控",
+   "url": "https://pitchhub.36kr.com/project/1678542585721862",
+   "province": "北京市"
+  },
+  {
+   "id": "2179915402644613",
+   "date": "2026-12-08",
+   "name": "同鑫光电",
+   "desc": "LED图形化蓝宝石衬底",
+   "industry": [
+    "工具软件"
+   ],
+   "round": "并购/合并",
+   "amount": "1.83亿人民币",
+   "investors": "天通股份",
+   "url": "https://pitchhub.36kr.com/project/2179915402644613",
+   "province": "江苏省"
+  },
+  {
+   "id": "2112869528180357",
+   "date": "2026-12-08",
+   "name": "愚公生物",
+   "desc": "限制性内切酶规模化生产企业",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "A+轮",
+   "amount": "数千万人民币",
+   "investors": "国金鼎兴、毅达资本",
+   "url": "https://pitchhub.36kr.com/project/2112869528180357",
+   "province": "江苏省"
+  },
+  {
+   "id": "2316755391301895",
+   "date": "2026-12-08",
+   "name": "识途科技",
+   "desc": "一家室内定位技术服务提供商",
+   "industry": [
+    "工具软件"
+   ],
+   "round": "天使轮",
+   "amount": "2000万人民币",
+   "investors": "金沙江联合资本、科大讯飞、磐古金服创投",
+   "url": "https://pitchhub.36kr.com/project/2316755391301895",
+   "province": "北京市"
+  },
+  {
+   "id": "1679732832162560",
+   "date": "2026-12-08",
+   "name": "萤石网络",
+   "desc": "全屋智能安全产品研发生产商",
+   "industry": [
+    "物联网/硬件"
+   ],
+   "round": "战略融资",
+   "amount": "10.65亿人民币",
+   "investors": "浙资运营",
+   "url": "https://pitchhub.36kr.com/project/1679732832162560",
+   "province": "浙江省"
+  },
+  {
+   "id": "2051871865302153",
+   "date": "2026-12-08",
+   "name": "精仪精测",
+   "desc": "管道泄漏监测系统提供商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B++轮",
+   "amount": "未透露",
+   "investors": "弘毅投资、兴泰资本",
+   "url": "https://pitchhub.36kr.com/project/2051871865302153",
+   "province": "天津市"
+  },
+  {
    "id": "4106536948588553",
    "date": "2026-12-08",
    "name": "邦泽电子",
@@ -149,6 +275,48 @@ window.__FINANCING_DATA__ = {
    "investors": "法国液化空气集团",
    "url": "https://pitchhub.36kr.com/project/2192501690622595",
    "province": "河南省"
+  },
+  {
+   "id": "2072095778701313",
+   "date": "2026-12-07",
+   "name": "镭测创芯",
+   "desc": "激光雷达技术与系统解决方案",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "国信创新投、国新国证投资、长城长富、青岛地铁股投",
+   "url": "https://pitchhub.36kr.com/project/2072095778701313",
+   "province": "山东省"
+  },
+  {
+   "id": "1818810816778376",
+   "date": "2026-12-07",
+   "name": "联信弘方",
+   "desc": "企业信息化建设行业应用软件产品提供商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "并购/合并",
+   "amount": "2.6亿人民币",
+   "investors": "中科江南",
+   "url": "https://pitchhub.36kr.com/project/1818810816778376",
+   "province": "北京市"
+  },
+  {
+   "id": "2012733130884614",
+   "date": "2026-12-07",
+   "name": "蓝海智能",
+   "desc": "工程设备制造商",
+   "industry": [
+    "智能硬件"
+   ],
+   "round": "A+轮",
+   "amount": "未透露",
+   "investors": "兴湘集团、大靖投资",
+   "url": "https://pitchhub.36kr.com/project/2012733130884614",
+   "province": "四川省"
   },
   {
    "id": "1958634906424321",
@@ -205,6 +373,34 @@ window.__FINANCING_DATA__ = {
    "investors": "OPPO、光环新网、中文在线",
    "url": "https://pitchhub.36kr.com/project/1678554927068166",
    "province": "北京市"
+  },
+  {
+   "id": "2362185077640578",
+   "date": "2026-12-06",
+   "name": "圆芯电子",
+   "desc": "柔性碳基芯片生产商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "Pre-A轮",
+   "amount": "数千万人民币",
+   "investors": "清源投资",
+   "url": "https://pitchhub.36kr.com/project/2362185077640578",
+   "province": "浙江省"
+  },
+  {
+   "id": "1678393461994503",
+   "date": "2026-12-06",
+   "name": "宜确半导体",
+   "desc": "高性能射频前端集成电路生产商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "云航资本",
+   "url": "https://pitchhub.36kr.com/project/1678393461994503",
+   "province": "江苏省"
   },
   {
    "id": "1958632083723270",
@@ -347,6 +543,20 @@ window.__FINANCING_DATA__ = {
    "investors": "中泰资本、国联锡洲基金、柯力传感、盛堃投资、中国雄安集团",
    "url": "https://pitchhub.36kr.com/project/3076756822814345",
    "province": "广东省"
+  },
+  {
+   "id": "1958567002575878",
+   "date": "2026-12-03",
+   "name": "数智引力",
+   "desc": "家庭智能健身设备提供商",
+   "industry": [
+    "智能硬件"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "云创投资",
+   "url": "https://pitchhub.36kr.com/project/1958567002575878",
+   "province": "福建省"
   },
   {
    "id": "2011471120221441",
