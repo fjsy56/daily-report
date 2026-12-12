@@ -1,5 +1,5 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "tech": [
     {
       "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
@@ -26,6 +26,22 @@ window.__NEWS_DATA__ = {
       "cat": "tech"
     },
     {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "excerpt": "纯代码Coding出有声视频",
+      "src": "量子位",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "excerpt": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "src": "量子位",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
       "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
       "url": "https://www.qbitai.com/2026/12/516661.html",
       "excerpt": "两款语音模型，一并放送",
@@ -48,25 +64,17 @@ window.__NEWS_DATA__ = {
       "src": "量子位",
       "tag": "大模型",
       "cat": "tech"
-    },
-    {
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "url": "https://www.qbitai.com/2026/12/516523.html",
-      "excerpt": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "src": "量子位",
-      "tag": "OpenAI",
-      "cat": "tech"
-    },
-    {
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "url": "https://www.qbitai.com/2026/12/516501.html",
-      "excerpt": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "src": "量子位",
-      "tag": "Agent",
-      "cat": "tech"
     }
   ],
   "app": [
+    {
+      "title": "GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道",
+      "url": "http://www.geekpark.net/news/375291",
+      "excerpt": "OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领",
+      "src": "极客公园",
+      "tag": "行业动态",
+      "cat": "app"
+    },
     {
       "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
       "url": "http://www.geekpark.net/news/375238",
@@ -84,35 +92,19 @@ window.__NEWS_DATA__ = {
       "cat": "app"
     },
     {
-      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
-      "url": "http://www.geekpark.net/news/375231",
-      "excerpt": "今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。",
-      "src": "极客公园",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "excerpt": "机器人必须及时应对变化",
+      "src": "量子位",
+      "tag": "具身智能",
+      "cat": "app"
+    },
+    {
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "excerpt": "把自家生态整闭环了…",
+      "src": "量子位",
       "tag": "Agent",
-      "cat": "app"
-    },
-    {
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "url": "https://www.qbitai.com/2026/12/516549.html",
-      "excerpt": "攻坚整机推理、端云协同与内生安全三道关",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "app"
-    },
-    {
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "url": "https://www.qbitai.com/2026/12/516515.html",
-      "excerpt": "接入1.5万插件",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "app"
-    },
-    {
-      "title": "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐",
-      "url": "https://www.ithome.com/1/040/779.htm",
-      "excerpt": "IT之家 12 月 11 日消息，据特斯拉 Robotaxi 官方 X 账号，Cybercab 无人驾驶出租车于当地时间 12 月 10 日 11 时在美国佛罗里达州迈阿密上线，为该车型第三座运营城市，也是首个得州以外城市。据官方账号及早期乘客应用报价，目前迈",
-      "src": "IT之家",
-      "tag": "马斯克",
       "cat": "app"
     }
   ],
@@ -126,64 +118,44 @@ window.__NEWS_DATA__ = {
       "cat": "enterprise"
     },
     {
-      "title": "摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界",
-      "url": "https://www.ithome.com/1/040/782.htm",
-      "excerpt": "IT之家 12 月 11 日消息，外媒 Android Headlines 今日曝光了摩托罗拉下一代耳夹式耳机，可以看到耳机上搭载了摄像头，报道称很可能是为联想 AI 助手 Qira 打造的。外媒表示，更多细节预计将在明年 1 月 6 日的 CES 2027 ",
+      "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
+      "url": "https://www.ithome.com/1/041/048.htm",
+      "excerpt": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。该版本是微软针对上述操作系统",
       "src": "IT之家",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "汇丰香港 App 鸿蒙版上架华为应用市场",
-      "url": "https://www.ithome.com/1/040/768.htm",
-      "excerpt": "IT之家 12 月 11 日消息，据IT之家小伙伴反馈，汇丰香港 App 鸿蒙版上架华为应用市场，名称为“香港汇丰流动理财应用程序尝鲜版”。应用介绍称，香港汇丰流动理财应用程序尝鲜版（汇丰香港 App）为汇丰客户而设，让您便捷、安全地随时随地处理日常理财需要。",
-      "src": "IT之家",
-      "tag": "华为",
-      "cat": "app"
-    },
-    {
-      "title": "高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等",
-      "url": "https://www.ithome.com/1/040/767.htm",
-      "excerpt": "IT之家 12 月 11 日消息，中国在线教育公司高途今日发布网络安全事件声明，公司部分业务系统发生网络安全事件。初步调查显示，未经授权的第三方获取了大量数据，可能包括用户手机号、自选昵称、课程及订单信息。IT之家从声明获悉，该公司于 12 月 9 日发现部分",
-      "src": "IT之家",
-      "tag": "行业动态",
+      "tag": "微软",
       "cat": "tech"
     }
   ],
   "overview": {
     "tech": [
       "AI",
-      "刚刚",
       "爆款沉淀一年半后",
       "小米眼镜想帮",
       "看清你",
-      "杨慧"
+      "杨慧",
+      "的下一次提速"
     ],
     "app": [
       "Agent",
-      "Claude",
-      "Anthropic",
-      "CEO",
-      "小米",
-      "手机发布"
+      "GPT-6.3",
+      "Astra",
+      "AI",
+      "GTA",
+      "TGA"
     ],
     "enterprise": [
-      "AI",
       "CEO",
+      "AI",
       "的起点",
-      "陪用户看世界",
-      "App",
-      "汇丰香港"
+      "Win10",
+      "Microsoft",
+      "微软停止向"
     ]
   },
   "hotwords": [
     {
       "w": "AI",
       "wt": 0.95
-    },
-    {
-      "w": "刚刚",
-      "wt": 0.65
     },
     {
       "w": "CEO",
@@ -194,8 +166,40 @@ window.__NEWS_DATA__ = {
       "wt": 0.55
     },
     {
-      "w": "Claude",
-      "wt": 0.55
+      "w": "GPT-6.3",
+      "wt": 0.45
+    },
+    {
+      "w": "Astra",
+      "wt": 0.45
+    },
+    {
+      "w": "GTA",
+      "wt": 0.45
+    },
+    {
+      "w": "TGA",
+      "wt": 0.45
+    },
+    {
+      "w": "解锁音频理解",
+      "wt": 0.45
+    },
+    {
+      "w": "央视曝光",
+      "wt": 0.45
+    },
+    {
+      "w": "短剧课程骗局",
+      "wt": 0.45
+    },
+    {
+      "w": "年度游戏",
+      "wt": 0.45
+    },
+    {
+      "w": "极客早知道",
+      "wt": 0.45
     },
     {
       "w": "爆款沉淀一年半后",
@@ -228,35 +232,7 @@ window.__NEWS_DATA__ = {
     {
       "w": "小米",
       "wt": 0.45
-    },
-    {
-      "w": "手机发布",
-      "wt": 0.45
-    },
-    {
-      "w": "谷歌智能眼镜发售",
-      "wt": 0.45
-    },
-    {
-      "w": "美元起",
-      "wt": 0.45
-    },
-    {
-      "w": "Sand.ai",
-      "wt": 0.45
-    },
-    {
-      "w": "字节",
-      "wt": 0.45
-    },
-    {
-      "w": "阿里",
-      "wt": 0.45
-    },
-    {
-      "w": "亿美元估值",
-      "wt": 0.45
     }
   ],
-  "total": 18
+  "total": 15
 };
