@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-12 00:15",
- "total": 1242,
+ "updated": "2026-12-12 15:25",
+ "total": 1247,
  "industries": [
   "产业升级",
   "企业服务",
@@ -109,6 +109,48 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "2205204722413957",
+   "date": "2026-12-10",
+   "name": "中创新材料",
+   "desc": "高端新材料制造商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "尚颀资本",
+   "url": "https://pitchhub.36kr.com/project/2205204722413957",
+   "province": "湖南省"
+  },
+  {
+   "id": "2066640873144325",
+   "date": "2026-12-10",
+   "name": "稊米汽车",
+   "desc": "汽车研发制造商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "战略融资",
+   "amount": "1亿人民币",
+   "investors": "嘉兴高新区产业基金投资有限公司",
+   "url": "https://pitchhub.36kr.com/project/2066640873144325",
+   "province": "上海市"
+  },
+  {
+   "id": "1965987732183305",
+   "date": "2026-12-10",
+   "name": "艾里奥斯",
+   "desc": "制药配套技术及产品提供商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "B轮",
+   "amount": "超亿人民币",
+   "investors": "国方创新、芯能创投",
+   "url": "https://pitchhub.36kr.com/project/1965987732183305",
+   "province": "上海市"
+  },
+  {
    "id": "2436786129591939",
    "date": "2026-12-09",
    "name": "孟眸生物",
@@ -163,6 +205,20 @@ window.__FINANCING_DATA__ = {
    "investors": "北京绿色能源和低碳产业投资基金、江苏高投集团、黄海金控",
    "url": "https://pitchhub.36kr.com/project/1678542585721862",
    "province": "北京市"
+  },
+  {
+   "id": "1823859011441031",
+   "date": "2026-12-08",
+   "name": "硅羿科技",
+   "desc": "纳米材料技术研发商",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "中皋私募基金",
+   "url": "https://pitchhub.36kr.com/project/1823859011441031",
+   "province": "上海市"
   },
   {
    "id": "2179915402644613",
@@ -275,6 +331,20 @@ window.__FINANCING_DATA__ = {
    "investors": "法国液化空气集团",
    "url": "https://pitchhub.36kr.com/project/2192501690622595",
    "province": "河南省"
+  },
+  {
+   "id": "1958597396861957",
+   "date": "2026-12-07",
+   "name": "芯胜半导体",
+   "desc": "化合物半导体外延片材料研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "A+轮",
+   "amount": "未透露",
+   "investors": "芯禾资本、紫荆创业、东吴创新资本",
+   "url": "https://pitchhub.36kr.com/project/1958597396861957",
+   "province": "浙江省"
   },
   {
    "id": "2072095778701313",
