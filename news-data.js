@@ -1,5 +1,5 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "tech": [
     {
       "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
@@ -26,43 +26,43 @@ window.__NEWS_DATA__ = {
       "cat": "tech"
     },
     {
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "excerpt": "纯代码Coding出有声视频",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "excerpt": "如何组织智能成为关键命题",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "url": "https://www.qbitai.com/2026/12/516705.html",
-      "excerpt": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "excerpt": "量子计算将以“双指数规律”增长",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "excerpt": "两款语音模型，一并放送",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "excerpt": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
       "src": "量子位",
-      "tag": "谷歌",
+      "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "excerpt": "SenseNova Realita",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "excerpt": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
       "src": "量子位",
-      "tag": "大模型",
+      "tag": "OpenAI",
       "cat": "tech"
     },
     {
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "excerpt": "“部分前沿研究能力超出预期”",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516815.html",
+      "excerpt": "“AI时代的奈飞正在冉冉升起”",
       "src": "量子位",
-      "tag": "大模型",
+      "tag": "行业动态",
       "cat": "tech"
     }
   ],
@@ -84,72 +84,96 @@ window.__NEWS_DATA__ = {
       "cat": "app"
     },
     {
-      "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
-      "url": "http://www.geekpark.net/news/375233",
-      "excerpt": "作者｜Wildcard 编辑｜靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。 输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出",
-      "src": "极客公园",
-      "tag": "谷歌",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "excerpt": "奥特曼：OpenAI彻底回来了",
+      "src": "量子位",
+      "tag": "行业动态",
       "cat": "app"
     },
     {
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516713.html",
-      "excerpt": "机器人必须及时应对变化",
-      "src": "量子位",
-      "tag": "具身智能",
+      "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
+      "url": "https://www.ithome.com/1/041/262.htm",
+      "excerpt": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容。他表示，今年，这场推广始于 HomeView 中枢，这是即将成为一系列 AI 设备中的第一个。明年将带来一些更具雄心的",
+      "src": "IT之家",
+      "tag": "苹果",
       "cat": "app"
     },
     {
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "excerpt": "把自家生态整闭环了…",
-      "src": "量子位",
-      "tag": "Agent",
+      "title": "古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验",
+      "url": "https://www.ithome.com/1/041/261.htm",
+      "excerpt": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼在新一期《Power On》通讯中透露，苹果正着力改善 iPhone 的多任务处理功能。古尔曼透露，苹果正在重新构思 iOS 28 及其他系统的多任务处理机制。苹果内部针对明年新系统的研发工作正逐步升",
+      "src": "IT之家",
+      "tag": "苹果",
+      "cat": "app"
+    },
+    {
+      "title": "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视",
+      "url": "https://www.ithome.com/1/041/259.htm",
+      "excerpt": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果计划在 2027 年推出一系列重磅产品，庆祝 iPhone 问世 20 周年，并考虑为 Apple Watch 系列手表带来一些重大变化。古尔曼透露，",
+      "src": "IT之家",
+      "tag": "苹果",
       "cat": "app"
     }
   ],
   "enterprise": [
     {
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "url": "https://www.qbitai.com/2026/12/516554.html",
-      "excerpt": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "src": "量子位",
-      "tag": "行业动态",
+      "title": "华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向",
+      "url": "http://www.geekpark.net/news/375295",
+      "excerpt": "华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万 12 月 12 日，华为「心声社区」公布了华为轮值董事长徐直军在「2026 全球核心供应伙伴大会」上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，",
+      "src": "极客公园",
+      "tag": "华为",
       "cat": "enterprise"
     },
     {
-      "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
-      "url": "https://www.ithome.com/1/041/048.htm",
-      "excerpt": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。该版本是微软针对上述操作系统",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "excerpt": "数学家已验证",
+      "src": "量子位",
+      "tag": "OpenAI",
+      "cat": "tech"
+    },
+    {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "excerpt": "纯代码Coding出有声视频",
+      "src": "量子位",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品",
+      "url": "https://www.ithome.com/1/041/260.htm",
+      "excerpt": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，称苹果计划在 iPhone 诞生 20 周年之际掀起有史以来最大规模的产品热潮。报道首先提到，预计苹果将在明年 3 月推出以下产品，开启新年：标准版 iPhone ",
       "src": "IT之家",
-      "tag": "微软",
+      "tag": "苹果",
       "cat": "tech"
     }
   ],
   "overview": {
     "tech": [
       "AI",
+      "MEET2027",
       "爆款沉淀一年半后",
       "小米眼镜想帮",
       "看清你",
-      "杨慧",
-      "的下一次提速"
+      "杨慧"
     ],
     "app": [
-      "Agent",
       "GPT-6.3",
       "Astra",
       "AI",
+      "古尔曼",
       "GTA",
       "TGA"
     ],
     "enterprise": [
-      "CEO",
-      "AI",
-      "的起点",
-      "Win10",
-      "Microsoft",
-      "微软停止向"
+      "F1",
+      "华为",
+      "营收望超万亿",
+      "昇腾发货破百万",
+      "比尔·盖茨",
+      "国际汽联"
     ]
   },
   "hotwords": [
@@ -158,19 +182,59 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
-      "w": "CEO",
-      "wt": 0.55
-    },
-    {
-      "w": "Agent",
-      "wt": 0.55
+      "w": "MEET2027",
+      "wt": 0.65
     },
     {
       "w": "GPT-6.3",
-      "wt": 0.45
+      "wt": 0.55
     },
     {
       "w": "Astra",
+      "wt": 0.55
+    },
+    {
+      "w": "OpenAI",
+      "wt": 0.55
+    },
+    {
+      "w": "iPhone",
+      "wt": 0.55
+    },
+    {
+      "w": "古尔曼",
+      "wt": 0.55
+    },
+    {
+      "w": "F1",
+      "wt": 0.45
+    },
+    {
+      "w": "华为",
+      "wt": 0.45
+    },
+    {
+      "w": "营收望超万亿",
+      "wt": 0.45
+    },
+    {
+      "w": "昇腾发货破百万",
+      "wt": 0.45
+    },
+    {
+      "w": "比尔·盖茨",
+      "wt": 0.45
+    },
+    {
+      "w": "国际汽联",
+      "wt": 0.45
+    },
+    {
+      "w": "需要中国车队",
+      "wt": 0.45
+    },
+    {
+      "w": "已有多家意向",
       "wt": 0.45
     },
     {
@@ -192,47 +256,7 @@ window.__NEWS_DATA__ = {
     {
       "w": "短剧课程骗局",
       "wt": 0.45
-    },
-    {
-      "w": "年度游戏",
-      "wt": 0.45
-    },
-    {
-      "w": "极客早知道",
-      "wt": 0.45
-    },
-    {
-      "w": "爆款沉淀一年半后",
-      "wt": 0.45
-    },
-    {
-      "w": "小米眼镜想帮",
-      "wt": 0.45
-    },
-    {
-      "w": "看清你",
-      "wt": 0.45
-    },
-    {
-      "w": "杨慧",
-      "wt": 0.45
-    },
-    {
-      "w": "的下一次提速",
-      "wt": 0.45
-    },
-    {
-      "w": "可能来自量子计算",
-      "wt": 0.45
-    },
-    {
-      "w": "Anthropic",
-      "wt": 0.45
-    },
-    {
-      "w": "小米",
-      "wt": 0.45
     }
   ],
-  "total": 15
+  "total": 18
 };
