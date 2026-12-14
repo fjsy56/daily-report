@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-12 15:25",
- "total": 1247,
+ "updated": "2026-12-14 10:31",
+ "total": 1248,
  "industries": [
   "产业升级",
   "企业服务",
@@ -149,6 +149,21 @@ window.__FINANCING_DATA__ = {
    "investors": "国方创新、芯能创投",
    "url": "https://pitchhub.36kr.com/project/1965987732183305",
    "province": "上海市"
+  },
+  {
+   "id": "4110106798759424",
+   "date": "2026-12-09",
+   "name": "融恒科技",
+   "desc": "消费品牌 AI 内容分发基础设施服务商。",
+   "industry": [
+    "企业服务",
+    "工具软件"
+   ],
+   "round": "种子轮",
+   "amount": "100万人民币",
+   "investors": "杨恺文、陈佳康、夏丰、霍璇依、欧阳彬艺、徐动达、郁家俊、杨鸣祥、朱海钦",
+   "url": "https://pitchhub.36kr.com/project/4110106798759424",
+   "province": "湖南省"
   },
   {
    "id": "2436786129591939",
