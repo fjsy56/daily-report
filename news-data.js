@@ -1,6 +1,14 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "tech": [
+    {
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "url": "https://www.qbitai.com/2026/12/517852.html",
+      "excerpt": "还能兼容92号汽油",
+      "src": "量子位",
+      "tag": "自动驾驶",
+      "cat": "tech"
+    },
     {
       "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
       "url": "https://www.qbitai.com/2026/12/517829.html",
@@ -18,91 +26,95 @@ window.__NEWS_DATA__ = {
       "cat": "tech"
     },
     {
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "excerpt": "国产算力生态迎来新变量",
-      "src": "量子位",
-      "tag": "DeepSeek",
-      "cat": "tech"
-    },
-    {
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "excerpt": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "url": "https://www.qbitai.com/2026/12/517765.html",
-      "excerpt": "",
-      "src": "量子位",
-      "tag": "OpenAI",
-      "cat": "tech"
-    },
-    {
-      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-      "url": "https://www.qbitai.com/2026/12/517698.html",
-      "excerpt": "亚马逊云科技提出「纵深信任」",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "小米米家智能净烟机 3 开启预售：新增燃气监测功能，2499 元",
-      "url": "https://www.ithome.com/1/044/223.htm",
-      "excerpt": "IT之家 12 月 18 日消息，小米今日宣布米家智能净烟机 3 开启预售，12 月 30 日晚 8 点新品首发，预售价 2499 元。据介绍，新品搭载三重净烟专利（四涡捕集气旋、高速后倾气流、防逸阻隔气帘），搭载新一代直流变频电机，风速达 14m/s，相比上",
+      "title": "某国产旗舰手机电池方案曝光：12000mAh 单电芯 + 100W 快充",
+      "url": "https://www.ithome.com/1/044/535.htm",
+      "excerpt": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。据",
       "src": "IT之家",
-      "tag": "小米",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警",
+      "url": "https://www.ithome.com/1/044/531.htm",
+      "excerpt": "IT之家 12 月 19 日消息，据逐浪新闻、新闻晨报，12 月 14 日，上海一家手机店内，一名男孩用打火机烧坏一台 iPhone Duo 的屏幕后跑离现场。店方已报警，寻求警方协助查找涉事男孩及其监护人。相关话题“男孩店内烧坏 iPhoneDuo 后逃跑”",
+      "src": "IT之家",
+      "tag": "苹果",
       "cat": "tech"
     }
   ],
   "app": [
     {
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "excerpt": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "excerpt": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
       "src": "量子位",
-      "tag": "具身智能",
+      "tag": "行业动态",
       "cat": "app"
     },
     {
-      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-      "url": "https://www.qbitai.com/2026/12/517693.html",
-      "excerpt": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "excerpt": "大Bench理论是对的",
       "src": "量子位",
-      "tag": "具身智能",
+      "tag": "行业动态",
       "cat": "app"
     },
     {
-      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
-      "url": "https://www.ithome.com/1/044/217.htm",
-      "excerpt": "IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示，计划此后每",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "excerpt": "",
+      "src": "量子位",
+      "tag": "Meta",
+      "cat": "app"
+    },
+    {
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "excerpt": "Livo要做仿生大脑。",
+      "src": "量子位",
+      "tag": "Agent",
+      "cat": "app"
+    },
+    {
+      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+      "url": "https://www.ithome.com/1/044/536.htm",
+      "excerpt": "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累",
       "src": "IT之家",
-      "tag": "OpenAI",
+      "tag": "英伟达",
       "cat": "app"
     }
   ],
-  "enterprise": [],
+  "enterprise": [
+    {
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "excerpt": "还是算力的问题",
+      "src": "量子位",
+      "tag": "谷歌",
+      "cat": "enterprise"
+    }
+  ],
   "overview": {
     "tech": [
       "AI",
+      "L3",
+      "Token",
       "API",
       "文明奇点照进现实",
-      "DeepSeek",
-      "迈向物理",
-      "时代"
+      "mAh"
     ],
     "app": [
-      "AIROB",
-      "Brio",
-      "OmAI",
-      "OttoPlex",
-      "F1",
-      "智飞盒子"
+      "AI",
+      "创造奇迹",
+      "MiniMax",
+      "刚刚",
+      "Meta",
+      "RSI"
     ],
-    "enterprise": []
+    "enterprise": [
+      "Jeff",
+      "Dean"
+    ]
   },
   "hotwords": [
     {
@@ -110,69 +122,81 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
-      "w": "OpenAI",
-      "wt": 0.75
+      "w": "创造奇迹",
+      "wt": 0.5
+    },
+    {
+      "w": "MiniMax",
+      "wt": 0.5
+    },
+    {
+      "w": "刚刚",
+      "wt": 0.5
+    },
+    {
+      "w": "Meta",
+      "wt": 0.5
+    },
+    {
+      "w": "RSI",
+      "wt": 0.5
+    },
+    {
+      "w": "Agent",
+      "wt": 0.5
+    },
+    {
+      "w": "对话陈安妮",
+      "wt": 0.5
+    },
+    {
+      "w": "Jeff",
+      "wt": 0.5
+    },
+    {
+      "w": "Dean",
+      "wt": 0.5
+    },
+    {
+      "w": "L3",
+      "wt": 0.5
+    },
+    {
+      "w": "Token",
+      "wt": 0.5
     },
     {
       "w": "API",
-      "wt": 0.55
+      "wt": 0.5
     },
     {
       "w": "文明奇点照进现实",
-      "wt": 0.55
+      "wt": 0.5
     },
     {
-      "w": "DeepSeek",
-      "wt": 0.55
+      "w": "for",
+      "wt": 0.5
     },
     {
-      "w": "迈向物理",
-      "wt": 0.55
+      "w": "All",
+      "wt": 0.5
     },
     {
-      "w": "时代",
-      "wt": 0.55
+      "w": "GPU",
+      "wt": 0.5
     },
     {
-      "w": "AIROB",
-      "wt": 0.55
+      "w": "韩国公布",
+      "wt": 0.5
     },
     {
-      "w": "Brio",
-      "wt": 0.55
+      "w": "上线三天数据",
+      "wt": 0.5
     },
     {
-      "w": "Skydive",
-      "wt": 0.55
-    },
-    {
-      "w": "OmAI",
-      "wt": 0.55
-    },
-    {
-      "w": "OttoPlex",
-      "wt": 0.55
-    },
-    {
-      "w": "F1",
-      "wt": 0.55
-    },
-    {
-      "w": "智飞盒子",
-      "wt": 0.55
-    },
-    {
-      "w": "开启预售",
-      "wt": 0.55
-    },
-    {
-      "w": "新增燃气监测功能",
-      "wt": 0.55
-    },
-    {
-      "w": "周活超",
-      "wt": 0.55
+      "w": "日均用户",
+      "wt": 0.5
     }
   ],
-  "total": 10
+  "total": 11
 };
