@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-18 18:42",
- "total": 1297,
+ "updated": "2026-12-19 18:09",
+ "total": 1298,
  "industries": [
   "产业升级",
   "企业服务",
@@ -234,6 +234,20 @@ window.__FINANCING_DATA__ = {
    "investors": "金沙江创投、明熠基金",
    "url": "https://pitchhub.36kr.com/project/2083596783053313",
    "province": "浙江省"
+  },
+  {
+   "id": "2011472157984002",
+   "date": "2026-12-15",
+   "name": "星翰新材料",
+   "desc": "纳米材料研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "茵联资本、苏州国发创投",
+   "url": "https://pitchhub.36kr.com/project/2011472157984002",
+   "province": "江苏省"
   },
   {
    "id": "1818822641307776",
