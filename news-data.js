@@ -1,48 +1,80 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "tech": [
     {
-      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-      "url": "https://www.qbitai.com/2026/12/517852.html",
-      "excerpt": "还能兼容92号汽油",
-      "src": "量子位",
-      "tag": "自动驾驶",
+      "title": "加速，超级加速，一直到精神分裂",
+      "url": "https://www.huxiu.com/article/4915002.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "url": "https://www.qbitai.com/2026/12/517829.html",
-      "excerpt": "跨本体跨任务零样本泛化",
-      "src": "量子位",
-      "tag": "具身智能",
+      "title": "AIGC从0到1",
+      "url": "https://www.huxiu.com/article/4915028.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "url": "https://www.qbitai.com/2026/12/517821.html",
-      "excerpt": "24小时AI自主科研系统，完全开源",
+      "title": "OpenAI 宣称攻克BSD 秩猜想，千禧年难题快被AI 包圆了",
+      "url": "https://www.huxiu.com/article/4915073.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "OpenAI",
+      "cat": "tech"
+    },
+    {
+      "title": "宇树科技拿钱去买理财很疯吗？",
+      "url": "https://www.huxiu.com/article/4915072.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "宇树",
+      "cat": "tech"
+    },
+    {
+      "title": "Seedance2.6的演技，全世界仅GPT-6.3可见？",
+      "url": "https://www.huxiu.com/article/4915070.html",
+      "excerpt": "",
+      "src": "虎嗅",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "excerpt": "想成为死前发财的游戏界梵高。",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "某国产旗舰手机电池方案曝光：12000mAh 单电芯 + 100W 快充",
-      "url": "https://www.ithome.com/1/044/535.htm",
-      "excerpt": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。据",
-      "src": "IT之家",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "excerpt": "没拍到的东西，也能被AI猜出来了！",
+      "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警",
-      "url": "https://www.ithome.com/1/044/531.htm",
-      "excerpt": "IT之家 12 月 19 日消息，据逐浪新闻、新闻晨报，12 月 14 日，上海一家手机店内，一名男孩用打火机烧坏一台 iPhone Duo 的屏幕后跑离现场。店方已报警，寻求警方协助查找涉事男孩及其监护人。相关话题“男孩店内烧坏 iPhoneDuo 后逃跑”",
-      "src": "IT之家",
-      "tag": "苹果",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "excerpt": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "src": "量子位",
+      "tag": "行业动态",
       "cat": "tech"
     }
   ],
   "app": [
+    {
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "excerpt": "编程成本暴降30%",
+      "src": "量子位",
+      "tag": "谷歌",
+      "cat": "app"
+    },
     {
       "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
       "url": "https://www.qbitai.com/2026/12/517984.html",
@@ -60,60 +92,53 @@ window.__NEWS_DATA__ = {
       "cat": "app"
     },
     {
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "excerpt": "",
-      "src": "量子位",
-      "tag": "Meta",
-      "cat": "app"
-    },
-    {
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "url": "https://www.qbitai.com/2026/12/517876.html",
-      "excerpt": "Livo要做仿生大脑。",
-      "src": "量子位",
-      "tag": "Agent",
-      "cat": "app"
-    },
-    {
-      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
-      "url": "https://www.ithome.com/1/044/536.htm",
-      "excerpt": "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累",
+      "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
+      "url": "https://www.ithome.com/1/044/780.htm",
+      "excerpt": "IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。IT之家从官方公布信息获悉，「迪迪虾」覆盖导航、",
       "src": "IT之家",
-      "tag": "英伟达",
+      "tag": "Agent",
       "cat": "app"
     }
   ],
   "enterprise": [
     {
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "url": "https://www.qbitai.com/2026/12/517864.html",
-      "excerpt": "还是算力的问题",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "excerpt": "",
       "src": "量子位",
-      "tag": "谷歌",
+      "tag": "行业动态",
       "cat": "enterprise"
+    },
+    {
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "excerpt": "未来数学论文的价值更多体现在叙事上",
+      "src": "量子位",
+      "tag": "行业动态",
+      "cat": "tech"
     }
   ],
   "overview": {
     "tech": [
       "AI",
-      "L3",
-      "Token",
-      "API",
-      "文明奇点照进现实",
-      "mAh"
+      "GPT-6.3",
+      "加速",
+      "超级加速",
+      "一直到精神分裂",
+      "AIGC"
     ],
     "app": [
-      "AI",
-      "创造奇迹",
-      "MiniMax",
       "刚刚",
-      "Meta",
-      "RSI"
+      "AI",
+      "Gemini",
+      "为并行开发而生",
+      "创造奇迹",
+      "MiniMax"
     ],
     "enterprise": [
-      "Jeff",
-      "Dean"
+      "AI",
+      "CEO",
+      "少赚数十亿美元"
     ]
   },
   "hotwords": [
@@ -122,81 +147,81 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
-      "w": "创造奇迹",
-      "wt": 0.5
-    },
-    {
-      "w": "MiniMax",
-      "wt": 0.5
+      "w": "GPT-6.3",
+      "wt": 0.52
     },
     {
       "w": "刚刚",
-      "wt": 0.5
+      "wt": 0.52
     },
     {
-      "w": "Meta",
-      "wt": 0.5
+      "w": "加速",
+      "wt": 0.44
     },
     {
-      "w": "RSI",
-      "wt": 0.5
+      "w": "超级加速",
+      "wt": 0.44
     },
     {
-      "w": "Agent",
-      "wt": 0.5
+      "w": "一直到精神分裂",
+      "wt": 0.44
     },
     {
-      "w": "对话陈安妮",
-      "wt": 0.5
+      "w": "AIGC",
+      "wt": 0.44
     },
     {
-      "w": "Jeff",
-      "wt": 0.5
+      "w": "OpenAI",
+      "wt": 0.44
     },
     {
-      "w": "Dean",
-      "wt": 0.5
+      "w": "BSD",
+      "wt": 0.44
     },
     {
-      "w": "L3",
-      "wt": 0.5
+      "w": "秩猜想",
+      "wt": 0.44
     },
     {
-      "w": "Token",
-      "wt": 0.5
+      "w": "包圆了",
+      "wt": 0.44
     },
     {
-      "w": "API",
-      "wt": 0.5
+      "w": "Seedance2.6",
+      "wt": 0.44
     },
     {
-      "w": "文明奇点照进现实",
-      "wt": 0.5
+      "w": "Astra",
+      "wt": 0.44
     },
     {
-      "w": "for",
-      "wt": 0.5
+      "w": "听声就能修",
+      "wt": 0.44
     },
     {
-      "w": "All",
-      "wt": 0.5
+      "w": "CEO",
+      "wt": 0.44
     },
     {
-      "w": "GPU",
-      "wt": 0.5
+      "w": "少赚数十亿美元",
+      "wt": 0.44
     },
     {
-      "w": "韩国公布",
-      "wt": 0.5
+      "w": "MEET2027",
+      "wt": 0.44
     },
     {
-      "w": "上线三天数据",
-      "wt": 0.5
+      "w": "Gemini",
+      "wt": 0.44
     },
     {
-      "w": "日均用户",
-      "wt": 0.5
+      "w": "为并行开发而生",
+      "wt": 0.44
+    },
+    {
+      "w": "创造奇迹",
+      "wt": 0.44
     }
   ],
-  "total": 11
+  "total": 14
 };
