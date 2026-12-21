@@ -1,145 +1,116 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "tech": [
     {
-      "title": "加速，超级加速，一直到精神分裂",
-      "url": "https://www.huxiu.com/article/4915002.html",
-      "excerpt": "",
-      "src": "虎嗅",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "excerpt": "模型与硬件的协同边界，正在被重新定义",
+      "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "AIGC从0到1",
-      "url": "https://www.huxiu.com/article/4915028.html",
-      "excerpt": "",
-      "src": "虎嗅",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "excerpt": "从算得更少转向硬件代价最小",
+      "src": "量子位",
+      "tag": "华为",
+      "cat": "tech"
+    },
+    {
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "excerpt": "俄罗斯方块专治顶级AI",
+      "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "OpenAI 宣称攻克BSD 秩猜想，千禧年难题快被AI 包圆了",
-      "url": "https://www.huxiu.com/article/4915073.html",
-      "excerpt": "",
-      "src": "虎嗅",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "excerpt": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "src": "量子位",
       "tag": "OpenAI",
       "cat": "tech"
     },
     {
-      "title": "宇树科技拿钱去买理财很疯吗？",
-      "url": "https://www.huxiu.com/article/4915072.html",
-      "excerpt": "",
-      "src": "虎嗅",
-      "tag": "宇树",
-      "cat": "tech"
-    },
-    {
-      "title": "Seedance2.6的演技，全世界仅GPT-6.3可见？",
-      "url": "https://www.huxiu.com/article/4915070.html",
-      "excerpt": "",
-      "src": "虎嗅",
-      "tag": "行业动态",
-      "cat": "tech"
-    },
-    {
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
-      "excerpt": "想成为死前发财的游戏界梵高。",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "excerpt": "科学大模型正在突破人类感知极限",
       "src": "量子位",
-      "tag": "行业动态",
+      "tag": "大模型",
       "cat": "tech"
     },
     {
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "url": "https://www.qbitai.com/2026/12/518009.html",
-      "excerpt": "没拍到的东西，也能被AI猜出来了！",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
+      "excerpt": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
       "src": "量子位",
-      "tag": "行业动态",
+      "tag": "大模型",
       "cat": "tech"
     },
     {
-      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517993.html",
-      "excerpt": "从预测结构到设计功能，生命科学迎来关键跃迁",
-      "src": "量子位",
-      "tag": "行业动态",
+      "title": "微软 XBOX 精英手柄 3 曝光：支持自由更换前面板、换用霍尔摇杆",
+      "url": "https://www.ithome.com/1/045/295.htm",
+      "excerpt": "IT之家 12 月 21 日消息，据科技媒体 Windows Central 今日爆料，微软 XBOX 精英手柄 3 的外观渲染图已经曝光。▲ 图源：Windows Central，下同据报道，XBOX 精英手柄虽然广受欢迎，但也因为质量问题饱受争议。此前的两",
+      "src": "IT之家",
+      "tag": "微软",
+      "cat": "tech"
+    },
+    {
+      "title": "华为 MatePad Mini 开更鸿蒙 7“130”新版本，率先支持苹果 Apple Watch 互联",
+      "url": "https://www.ithome.com/1/045/292.htm",
+      "excerpt": "IT之家 12 月 21 日消息，据用户反馈，华为 MatePad Mini 小平板今日率先开更鸿蒙 HarmonyOS 7.0.0.130 SP12 版本，包体大小约 1.14GB。新版本带来了小艺帮记跨端同步、键鼠共享、苹果设备互联等功能。IT之家附新版本",
+      "src": "IT之家",
+      "tag": "苹果",
       "cat": "tech"
     }
   ],
   "app": [
     {
-      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "url": "https://www.qbitai.com/2026/12/517989.html",
-      "excerpt": "编程成本暴降30%",
-      "src": "量子位",
-      "tag": "谷歌",
-      "cat": "app"
-    },
-    {
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "url": "https://www.qbitai.com/2026/12/517984.html",
-      "excerpt": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "excerpt": "一方客厅养一方机器人，专治买完吃灰",
       "src": "量子位",
       "tag": "行业动态",
       "cat": "app"
     },
     {
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "url": "https://www.qbitai.com/2026/12/517972.html",
-      "excerpt": "大Bench理论是对的",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "excerpt": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
       "src": "量子位",
-      "tag": "行业动态",
+      "tag": "具身智能",
       "cat": "app"
     },
     {
-      "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
-      "url": "https://www.ithome.com/1/044/780.htm",
-      "excerpt": "IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。IT之家从官方公布信息获悉，「迪迪虾」覆盖导航、",
+      "title": "鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通",
+      "url": "https://www.ithome.com/1/045/299.htm",
+      "excerpt": "IT之家 12 月 21 日消息，鸿海 (Hong Hai, Foxconn) 今日宣布明年将在企业成立 52 年来首次出席 CES 消费电子展，并在拉斯维加斯会展中心北馆与西馆各设置一个展位。鸿海将在 CES 2027 上展现该集团在 AI 和电动出行领域的",
       "src": "IT之家",
-      "tag": "Agent",
+      "tag": "具身智能",
       "cat": "app"
     }
   ],
-  "enterprise": [
-    {
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "url": "https://www.qbitai.com/2026/12/517999.html",
-      "excerpt": "",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "enterprise"
-    },
-    {
-      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "url": "https://www.qbitai.com/2026/12/517995.html",
-      "excerpt": "未来数学论文的价值更多体现在叙事上",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "tech"
-    }
-  ],
+  "enterprise": [],
   "overview": {
     "tech": [
       "AI",
-      "GPT-6.3",
-      "加速",
-      "超级加速",
-      "一直到精神分裂",
-      "AIGC"
+      "MEET2027",
+      "全开源了",
+      "GPT",
+      "Claude",
+      "Qwen"
     ],
     "app": [
-      "刚刚",
       "AI",
-      "Gemini",
-      "为并行开发而生",
-      "创造奇迹",
-      "MiniMax"
+      "Thinker-RSI",
+      "优必选",
+      "CES",
+      "鸿海",
+      "年历史首度参加"
     ],
-    "enterprise": [
-      "AI",
-      "CEO",
-      "少赚数十亿美元"
-    ]
+    "enterprise": []
   },
   "hotwords": [
     {
@@ -147,81 +118,81 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
-      "w": "GPT-6.3",
-      "wt": 0.52
+      "w": "MEET2027",
+      "wt": 0.59
     },
     {
-      "w": "刚刚",
-      "wt": 0.52
+      "w": "全开源了",
+      "wt": 0.47
     },
     {
-      "w": "加速",
-      "wt": 0.44
+      "w": "GPT",
+      "wt": 0.47
     },
     {
-      "w": "超级加速",
-      "wt": 0.44
+      "w": "Claude",
+      "wt": 0.47
     },
     {
-      "w": "一直到精神分裂",
-      "wt": 0.44
-    },
-    {
-      "w": "AIGC",
-      "wt": 0.44
+      "w": "Qwen",
+      "wt": 0.47
     },
     {
       "w": "OpenAI",
-      "wt": 0.44
+      "wt": 0.47
     },
     {
-      "w": "BSD",
-      "wt": 0.44
+      "w": "AI4S",
+      "wt": 0.47
     },
     {
-      "w": "秩猜想",
-      "wt": 0.44
+      "w": "Thinker-RSI",
+      "wt": 0.47
     },
     {
-      "w": "包圆了",
-      "wt": 0.44
+      "w": "优必选",
+      "wt": 0.47
     },
     {
-      "w": "Seedance2.6",
-      "wt": 0.44
+      "w": "CES",
+      "wt": 0.47
     },
     {
-      "w": "Astra",
-      "wt": 0.44
+      "w": "鸿海",
+      "wt": 0.47
     },
     {
-      "w": "听声就能修",
-      "wt": 0.44
+      "w": "年历史首度参加",
+      "wt": 0.47
     },
     {
-      "w": "CEO",
-      "wt": 0.44
+      "w": "年双展位秀",
+      "wt": 0.47
     },
     {
-      "w": "少赚数十亿美元",
-      "wt": 0.44
+      "w": "机器人",
+      "wt": 0.47
     },
     {
-      "w": "MEET2027",
-      "wt": 0.44
+      "w": "电动交通",
+      "wt": 0.47
     },
     {
-      "w": "Gemini",
-      "wt": 0.44
+      "w": "XBOX",
+      "wt": 0.47
     },
     {
-      "w": "为并行开发而生",
-      "wt": 0.44
+      "w": "微软",
+      "wt": 0.47
     },
     {
-      "w": "创造奇迹",
-      "wt": 0.44
+      "w": "精英手柄",
+      "wt": 0.47
+    },
+    {
+      "w": "换用霍尔摇杆",
+      "wt": 0.47
     }
   ],
-  "total": 14
+  "total": 11
 };
