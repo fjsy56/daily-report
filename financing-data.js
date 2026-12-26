@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-22 20:16",
- "total": 1317,
+ "updated": "2026-12-26 16:05",
+ "total": 1350,
  "industries": [
   "产业升级",
   "企业服务",
@@ -111,6 +111,330 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "4129189240074503",
+   "date": "2026-12-24",
+   "name": "农业银行",
+   "desc": "综合性金融服务提供商",
+   "industry": [
+    "金融"
+   ],
+   "round": "定向增发",
+   "amount": "1600亿人民币",
+   "investors": "中华人民共和国财政部、中国烟草、双维投资",
+   "url": "https://pitchhub.36kr.com/project/4129189240074503",
+   "province": "北京市"
+  },
+  {
+   "id": "4129189176701190",
+   "date": "2026-12-24",
+   "name": "中国人保",
+   "desc": "综合性保险金融公司",
+   "industry": [
+    "金融"
+   ],
+   "round": "定向增发",
+   "amount": "150亿人民币",
+   "investors": "中华人民共和国财政部",
+   "url": "https://pitchhub.36kr.com/project/4129189176701190",
+   "province": "北京市"
+  },
+  {
+   "id": "2205150237143688",
+   "date": "2026-12-23",
+   "name": "驰拓科技",
+   "desc": "MRAM存储解决商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "C轮",
+   "amount": "超10亿人民币",
+   "investors": "混改基金、中国移动、中国船舶集团、珠海科技产业集团、临安科投集团、中信金石、浙江产投、海富产业基金",
+   "url": "https://pitchhub.36kr.com/project/2205150237143688",
+   "province": "浙江省"
+  },
+  {
+   "id": "1817517117228931",
+   "date": "2026-12-23",
+   "name": "亿芯源Eochip",
+   "desc": "光通信集成电路产品提供商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "并购/合并",
+   "amount": "6.48亿人民币",
+   "investors": "英集芯",
+   "url": "https://pitchhub.36kr.com/project/1817517117228931",
+   "province": "福建省"
+  },
+  {
+   "id": "1678376750691335",
+   "date": "2026-12-23",
+   "name": "天隆科技",
+   "desc": "POCT检验仪器研发商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "科华生物",
+   "url": "https://pitchhub.36kr.com/project/1678376750691335",
+   "province": "广东省"
+  },
+  {
+   "id": "2011448756192518",
+   "date": "2026-12-23",
+   "name": "天隆生物科技",
+   "desc": "诊断试剂研发生产商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "科华生物",
+   "url": "https://pitchhub.36kr.com/project/2011448756192518",
+   "province": "江苏省"
+  },
+  {
+   "id": "2192475239768450",
+   "date": "2026-12-23",
+   "name": "众联科技",
+   "desc": "移动互联网数字营销服务商",
+   "industry": [
+    "工具软件"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "元起资本",
+   "url": "https://pitchhub.36kr.com/project/2192475239768450",
+   "province": "福建省"
+  },
+  {
+   "id": "3934596141075590",
+   "date": "2026-12-23",
+   "name": "行之途即时配送机器人",
+   "desc": "万亿赛道：小区写字楼等封闭场景配送机器人",
+   "industry": [
+    "前沿技术",
+    "智能硬件"
+   ],
+   "round": "Pre-A轮",
+   "amount": "6000万人民币",
+   "investors": "中汇金集团",
+   "url": "https://pitchhub.36kr.com/project/3934596141075590",
+   "province": "江苏省"
+  },
+  {
+   "id": "2144812243649799",
+   "date": "2026-12-23",
+   "name": "海舶",
+   "desc": "智能无人船全产业链研发制造商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "A+轮",
+   "amount": "数千万人民币",
+   "investors": "泥藕资本",
+   "url": "https://pitchhub.36kr.com/project/2144812243649799",
+   "province": "北京市"
+  },
+  {
+   "id": "1817543086999432",
+   "date": "2026-12-22",
+   "name": "依威能源集团",
+   "desc": "电动汽车充电的专业公司",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "联和力世纪",
+   "url": "https://pitchhub.36kr.com/project/1817543086999432",
+   "province": "上海市"
+  },
+  {
+   "id": "1679724339188488",
+   "date": "2026-12-22",
+   "name": "芳禾数据",
+   "desc": "数据融合应用与安全服务提供商",
+   "industry": [
+    "前沿技术"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "万联天泽、广科创投、广东省科学院",
+   "url": "https://pitchhub.36kr.com/project/1679724339188488",
+   "province": "广东省"
+  },
+  {
+   "id": "2073726672601353",
+   "date": "2026-12-22",
+   "name": "优邦科技",
+   "desc": "电子、电器胶粘密封材料的研发、生产与销售",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "IPO",
+   "amount": "7.49亿人民币",
+   "investors": "公开发行",
+   "url": "https://pitchhub.36kr.com/project/2073726672601353",
+   "province": "广东省"
+  },
+  {
+   "id": "2011454989223171",
+   "date": "2026-12-22",
+   "name": "涟屹科技",
+   "desc": "滑动轴承制造商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "C轮",
+   "amount": "数千万人民币",
+   "investors": "浙商资本",
+   "url": "https://pitchhub.36kr.com/project/2011454989223171",
+   "province": "上海市"
+  },
+  {
+   "id": "2001126803185793",
+   "date": "2026-12-22",
+   "name": "奥拉半导体",
+   "desc": "芯片设计商",
+   "industry": [
+    "先进制造",
+    "通信/半导体"
+   ],
+   "round": "并购/合并",
+   "amount": "36.98亿人民币",
+   "investors": "同和万盈",
+   "url": "https://pitchhub.36kr.com/project/2001126803185793",
+   "province": "浙江省"
+  },
+  {
+   "id": "1679805328102150",
+   "date": "2026-12-22",
+   "name": "阿尔特",
+   "desc": "汽车整车开发商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "战略融资",
+   "amount": "未透露",
+   "investors": "富鼎电子科技",
+   "url": "https://pitchhub.36kr.com/project/1679805328102150",
+   "province": "北京市"
+  },
+  {
+   "id": "2192498097529480",
+   "date": "2026-12-22",
+   "name": "丰乐农化",
+   "desc": "低毒农药生产商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "并购/合并",
+   "amount": "2.5434亿人民币",
+   "investors": "湖南海利",
+   "url": "https://pitchhub.36kr.com/project/2192498097529480",
+   "province": "安徽省"
+  },
+  {
+   "id": "1679738085806855",
+   "date": "2026-12-22",
+   "name": "虬龙科技",
+   "desc": "自动挡电动摩托车研发制造商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "C轮",
+   "amount": "未透露",
+   "investors": "渝富控股",
+   "url": "https://pitchhub.36kr.com/project/1679738085806855",
+   "province": "浙江省"
+  },
+  {
+   "id": "1678293745611777",
+   "date": "2026-12-22",
+   "name": "元戎启行",
+   "desc": "L4级自动驾驶科技服务商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "D轮",
+   "amount": "近2亿美元",
+   "investors": "未披露",
+   "url": "https://pitchhub.36kr.com/project/1678293745611777",
+   "province": "广东省"
+  },
+  {
+   "id": "4129188708724999",
+   "date": "2026-12-21",
+   "name": "协济科技",
+   "desc": "科技推广和应用服务业提供商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "华建集团",
+   "url": "https://pitchhub.36kr.com/project/4129188708724999",
+   "province": "上海市"
+  },
+  {
+   "id": "2011456068814089",
+   "date": "2026-12-21",
+   "name": "广西建工",
+   "desc": "大型建筑安装服务提供商",
+   "industry": [
+    "房产地产"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "宏桂集团",
+   "url": "https://pitchhub.36kr.com/project/2011456068814089",
+   "province": "广西壮族自治区"
+  },
+  {
+   "id": "2317935791180035",
+   "date": "2026-12-21",
+   "name": "银海融资租赁",
+   "desc": "融资租赁服务机构",
+   "industry": [
+    "金融"
+   ],
+   "round": "战略融资",
+   "amount": "未透露",
+   "investors": "重庆股份转让中心、渝富控股",
+   "url": "https://pitchhub.36kr.com/project/2317935791180035",
+   "province": "重庆市"
+  },
+  {
+   "id": "1992379789443722",
+   "date": "2026-12-21",
+   "name": "磐盟半导体",
+   "desc": "3-8寸半导体硅片供应商",
+   "industry": [
+    "通信/半导体"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "云泽资本",
+   "url": "https://pitchhub.36kr.com/project/1992379789443722",
+   "province": "江西省"
+  },
+  {
+   "id": "1744026209672068",
+   "date": "2026-12-21",
+   "name": "Dreame追觅",
+   "desc": "智能生活家电科技研发企业",
+   "industry": [
+    "消费电商"
+   ],
+   "round": "战略融资",
+   "amount": "约20亿元人民币",
+   "investors": "京东集团",
+   "url": "https://pitchhub.36kr.com/project/1744026209672068",
+   "province": "江苏省"
+  },
+  {
    "id": "2205164065223298",
    "date": "2026-12-21",
    "name": "LZR高材",
@@ -210,6 +534,62 @@ window.__FINANCING_DATA__ = {
    "province": "浙江省"
   },
   {
+   "id": "1678548756132868",
+   "date": "2026-12-20",
+   "name": "深水规院",
+   "desc": "水务勘察设计服务提供商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "深圳环境水务集团",
+   "url": "https://pitchhub.36kr.com/project/1678548756132868",
+   "province": "广东省"
+  },
+  {
+   "id": "2092866484227205",
+   "date": "2026-12-20",
+   "name": "乾景防务",
+   "desc": "有源相控阵核心技术研发商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "国禾投资",
+   "url": "https://pitchhub.36kr.com/project/2092866484227205",
+   "province": "陕西省"
+  },
+  {
+   "id": "1678422483760132",
+   "date": "2026-12-20",
+   "name": "开鸿数字",
+   "desc": "物联网操作系统开发商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "中美创投、华富资本、善合基金、物美联合资本",
+   "url": "https://pitchhub.36kr.com/project/1678422483760132",
+   "province": "中国"
+  },
+  {
+   "id": "2144623762588933",
+   "date": "2026-12-20",
+   "name": "弈人科技",
+   "desc": "交通大数据服务运营商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "浙创投、行律投资",
+   "url": "https://pitchhub.36kr.com/project/2144623762588933",
+   "province": "中国"
+  },
+  {
    "id": "2079390907078656",
    "date": "2026-12-20",
    "name": "屹艮科技",
@@ -251,6 +631,21 @@ window.__FINANCING_DATA__ = {
    "investors": "中金资本、优必选科技、普罗资本、卓源亚洲",
    "url": "https://pitchhub.36kr.com/project/3213302850221829",
    "province": "浙江省"
+  },
+  {
+   "id": "3014695702414209",
+   "date": "2026-12-17",
+   "name": "瑞普晨创",
+   "desc": "干细胞再生技术创新的高科技生命健康企业。",
+   "industry": [
+    "前沿技术",
+    "医疗健康"
+   ],
+   "round": "A++轮",
+   "amount": "未透露",
+   "investors": "建安投资基金、君联资本、浙创科技",
+   "url": "https://pitchhub.36kr.com/project/3014695702414209",
+   "province": "中国"
   },
   {
    "id": "1678479021503488",
@@ -393,6 +788,35 @@ window.__FINANCING_DATA__ = {
    "province": "浙江省"
   },
   {
+   "id": "2072138704322819",
+   "date": "2026-12-16",
+   "name": "未来宇航",
+   "desc": "商业航天产业服务平台",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B+轮",
+   "amount": "未透露",
+   "investors": "通财创投",
+   "url": "https://pitchhub.36kr.com/project/2072138704322819",
+   "province": "中国"
+  },
+  {
+   "id": "3014312556300673",
+   "date": "2026-12-16",
+   "name": "指数科技",
+   "desc": "AI生成硬件解决方案提供商",
+   "industry": [
+    "前沿技术",
+    "先进制造"
+   ],
+   "round": "A轮",
+   "amount": "未透露",
+   "investors": "力合科创",
+   "url": "https://pitchhub.36kr.com/project/3014312556300673",
+   "province": "中国"
+  },
+  {
    "id": "1818822722998407",
    "date": "2026-12-16",
    "name": "汉特云",
@@ -448,6 +872,49 @@ window.__FINANCING_DATA__ = {
    "investors": "金沙江创投、明熠基金",
    "url": "https://pitchhub.36kr.com/project/2083596783053313",
    "province": "浙江省"
+  },
+  {
+   "id": "2077576595363587",
+   "date": "2026-12-15",
+   "name": "翌日科技",
+   "desc": "物联网方案服务提供商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "业如基金",
+   "url": "https://pitchhub.36kr.com/project/2077576595363587",
+   "province": "中国"
+  },
+  {
+   "id": "1713087937456386",
+   "date": "2026-12-15",
+   "name": "中科奥格",
+   "desc": "异种器官移植供体猪研发商",
+   "industry": [
+    "前沿技术",
+    "医疗健康"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "亚美合众",
+   "url": "https://pitchhub.36kr.com/project/1713087937456386",
+   "province": "中国"
+  },
+  {
+   "id": "1974400891791113",
+   "date": "2026-12-15",
+   "name": "中科微智",
+   "desc": "儿童生长发育生物技术研发商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "A+轮",
+   "amount": "未透露",
+   "investors": "昌发展",
+   "url": "https://pitchhub.36kr.com/project/1974400891791113",
+   "province": "中国"
   },
   {
    "id": "1818775104524421",
