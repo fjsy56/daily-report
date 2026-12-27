@@ -1,163 +1,163 @@
 window.__NEWS_DATA__ = {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "tech": [
     {
-      "title": "孙正义，危如累卵",
-      "url": "https://www.huxiu.com/article/4917248.html?f=rss",
-      "excerpt": "本文来自微信公众号： 字母AI ，作者：袁心玥孙正义又遇到麻烦了。12月25日，据彭博社报道，软银集团已暂缓旗下数据中心开发商SB Energy的上市计划。此前，这家公司希望以500亿美元的估值融资数十亿美元，为孙正义在美国推进的一项规模高达5000亿美元的A",
+      "title": "女股神，看错了AI周期",
+      "url": "https://www.huxiu.com/article/4917417.html?f=rss",
+      "excerpt": "出品｜妙投APP作者｜董必政编辑｜丁萍头图｜AI制图AI圈又迎来一针强心剂。给这盆火添柴的，正是“女股神”凯茜·伍德。她公开表示，AI革命才刚刚开始，GPU和CPU的短缺还将持续相当长一段时间。20世纪末的电信泡沫留下了大量“暗光纤”，如今的AI产业却面临算力",
       "src": "虎嗅",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "刘强东、张一鸣、王兴，开抢阿里腾讯铁饭碗？",
-      "url": "https://www.huxiu.com/article/4917246.html?f=rss",
-      "excerpt": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥最近，国内几家互联网大厂，又在惦记着咱们的钱包了。12月21日，美团推出全新的个人智能体“小美”，同步上线AI钱包。仅仅4天后，京东又上线了行业首个面向Computer Use（AI操作电脑）场景的语音支付功",
-      "src": "虎嗅",
-      "tag": "阿里",
-      "cat": "tech"
-    },
-    {
-      "title": "“年度歌手为何是个陌生人？”QQ音乐年度报告“闹鬼”，回应称“算法或有偏差”",
-      "url": "https://www.huxiu.com/article/4917245.html?f=rss",
-      "excerpt": "本文来自微信公众号： 新浪财经 ，作者：马世雯“我听了五百遍的歌，怎么不是年度歌曲？”“年度歌手竟然是我不认识的人？”近日，QQ音乐发布2026年度报告。然而，多位用户反映年度报告数据不准确，引发广泛讨论。一方面，部分数据遗漏，导致播放次数对不上、年度歌手不准",
+      "title": "资本押注AI影视工具一年，谁挣钱，谁得利，谁痛苦？",
+      "url": "https://www.huxiu.com/article/4917405.html?f=rss",
+      "excerpt": "本文来自微信公众号： 骨朵 ，作者：GuDuo骨朵编辑部一年时间，形势已然大变。2026年对于影视行业，是技术快速进阶，同时集体陷入焦虑的一年。AI工具大规模渗透短剧、广告、长短视频生产全流程，行业资金流向发生根本性偏移。资本的热钱不再只砸向传统影视项目，转而",
       "src": "虎嗅",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "地方国资，加速布局商业航天",
-      "url": "https://www.huxiu.com/article/4917243.html?f=rss",
-      "excerpt": "本文来自微信公众号： 财联社 ，制图：郭松峤，作者：郭松峤地方国资正在加速布局商业航天。财联社记者获悉，火圣宇航（北京）科技有限公司近日完成近亿元A轮融资，资方名单中出现宁波地方国资背景主体。此外，近段时间，宁波30亿元商业航天基金落地，合肥注册资本15亿元的",
+      "title": "530 亿是认缴，1000 亿是计划：中国移动的账怎么算？",
+      "url": "https://www.huxiu.com/article/4917416.html?f=rss",
+      "excerpt": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣，原文标题：《530 亿是认缴，1000 亿是计划：中国移动的账怎么算？》530亿元认缴，出资期限到2031年12月15日；第一年账上能有多少钱，工商登记看不到。能确定的是最晚期限，不能确定的是实缴节",
       "src": "虎嗅",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "AI不只替代劳动，还在改写权力结构",
-      "url": "https://www.huxiu.com/article/4917242.html?f=rss",
-      "excerpt": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹从智能体自治到治理规模化，一场新的管理革命正在酝酿。—不妨想象一个未来。AI已经承担了人类绝大部分劳动。没有失业带来的生存危机，没有资本家对生产资料的垄断，所有人平等地分享智能创造的财富。人类实现了几千年来",
+      "title": "AI解决马桶水溅屁股难题",
+      "url": "https://www.huxiu.com/article/4917413.html?f=rss",
+      "excerpt": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《刚刚，AI解决马桶水溅屁股难题》亏贼！上厕所被马桶水溅到屁股的百年难题，终于被不用马桶的AI解决了～最近，一位名叫@noclipepe的外国小哥，决定用先进AI工具保护屁屁，vibe coding",
       "src": "虎嗅",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "医保局给了高价药五年时间",
-      "url": "https://www.huxiu.com/article/4917233.html?f=rss",
-      "excerpt": "本文来自微信公众号： 西直门洞健 ，作者：医研堂堂主12月24日，国务院新闻办公室举行政策吹风会。国家医保局医药服务管理司司长黄心宇给出了一张时间表：从2027年开始，分批推进集采药品医保支付标准改革，用五年左右的时间，在全国统一执行。按照正在研究的方案，通过",
+      "title": "顶流直播网红，集体退潮",
+      "url": "https://www.huxiu.com/article/4917412.html?f=rss",
+      "excerpt": "本文来自微信公众号： 格隆 ，作者：独行侠数据支持|勾股大数据（www.gogudata.com）10月16日，停播两年后的小杨哥在“小杨臻选”直播间短暂露了面。前后大概四五分钟，没挂商品链接，也没带货。评论区有人问“他们是AI吗”，直播间累计观看不到2000",
       "src": "虎嗅",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "做空多年，大佬爆亏200多亿",
-      "url": "https://www.huxiu.com/article/4917241.html?f=rss",
-      "excerpt": "本文来自微信公众号： 格隆 ，作者：阿拉贡，原文标题：《做空多年，大佬爆亏200多亿！》数据支持|勾股大数据（www.gogudata.com）2026年岁末的华尔街，90岁的卡尔·伊坎站在了悬崖边。身家一度高达261亿美元的“企业掠夺者”，如今财富缩水超九成",
+      "title": "哈佛最新研究，揭秘AI 看病最大的坑",
+      "url": "https://www.huxiu.com/article/4917411.html?f=rss",
+      "excerpt": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《哈佛最新研究，揭秘 AI 看病最大的坑》「我回去问了AI，AI说你这个药特别适合我这个病，你真是个好医生。」从挂号前咨询应该看哪个科，到候诊时解读检查报告，再到回家后研究医生开的处方，在看病",
       "src": "虎嗅",
       "tag": "行业动态",
       "cat": "tech"
     },
     {
-      "title": "现在，硅谷最火职业是“女巫”",
-      "url": "https://www.huxiu.com/article/4917240.html?f=rss",
-      "excerpt": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《现在，硅谷最火职业是「女巫」》笑不活了！原来AI的尽头真是玄学啊。一觉醒来，咋硅谷的精英们，全都迷上了占星术。据外媒Business Insider爆料，OpenAI、Meta等顶尖科技大厂，有一",
+      "title": "为了防AI，美国人把柯达和施乐买爆了",
+      "url": "https://www.huxiu.com/article/4917409.html?f=rss",
+      "excerpt": "本文来自微信公众号： 字母榜 ，作者：小金牙AI越助长黑客的气焰，施乐和柯达的生意就越好做。至少，美国散户是这么想的。随着AI网络攻击激增，美国散户开始大举买入这两家老牌科技公司的股票。卖打印机的施乐，股价在6个交易日里暴涨138%，卖胶卷的柯达，半个月里也涨",
       "src": "虎嗅",
+      "tag": "行业动态",
+      "cat": "tech"
+    },
+    {
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "excerpt": "AI正式进入许愿创作时代",
+      "src": "量子位",
       "tag": "行业动态",
       "cat": "tech"
     }
   ],
   "app": [
     {
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "url": "https://www.qbitai.com/2026/12/519626.html",
-      "excerpt": "支持以文搜图、以图搜图及局部区域搜索。",
-      "src": "量子位",
-      "tag": "DeepSeek",
+      "title": "封堵Personal Agent一年多后，亚马逊先向这家创业公司松口",
+      "url": "https://www.huxiu.com/article/4917414.html?f=rss",
+      "excerpt": "出品｜虎嗅科技组作者｜黄天媛编辑｜苗正卿头图｜亚马逊过去一年多，在硅谷的AI圈子里，亚马逊几乎成了反Personal Agent消费的代表。封禁爬虫、更新协议、切断访问，无论是OpenAI的ChatGPT、Meta的Muse，还是其他数十款外部智能体，亚马逊的",
+      "src": "虎嗅",
+      "tag": "Agent",
       "cat": "app"
     },
     {
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-      "url": "https://www.qbitai.com/2026/12/519664.html",
-      "excerpt": "从精准归因到能力演进",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "excerpt": "终极目标是亲手下架Claude Code",
       "src": "量子位",
-      "tag": "行业动态",
-      "cat": "tech"
+      "tag": "Agent",
+      "cat": "app"
     },
     {
-      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-      "url": "https://www.qbitai.com/2026/12/519644.html",
-      "excerpt": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "excerpt": "AI的数据供给，也要拼工业化",
       "src": "量子位",
-      "tag": "芯片",
-      "cat": "tech"
+      "tag": "Agent",
+      "cat": "app"
     },
     {
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "url": "https://www.qbitai.com/2026/12/519593.html",
-      "excerpt": "Claude此前就被质疑故意搞砸AI研究",
-      "src": "量子位",
-      "tag": "行业动态",
-      "cat": "tech"
+      "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+      "url": "https://www.ithome.com/1/048/214.htm",
+      "excerpt": "IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（Pavan Davuluri）接受采访时表示，操作系统中现有的许多安全措施，是基于传统的应用使用模式而设计的",
+      "src": "IT之家",
+      "tag": "微软",
+      "cat": "app"
     }
   ],
   "enterprise": [
     {
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "url": "https://www.qbitai.com/2026/12/519541.html",
-      "excerpt": "6.3 Astra薅羊毛，薅了个寂寞",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "excerpt": "神经网络只是通向AGI的「脚手架」吗？",
       "src": "量子位",
-      "tag": "行业动态",
+      "tag": "OpenAI",
       "cat": "tech"
     },
     {
-      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/519504.html",
-      "excerpt": "产业AI走向去中心化",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "excerpt": "张量的欧几里得几何",
       "src": "量子位",
-      "tag": "行业动态",
+      "tag": "OpenAI",
       "cat": "tech"
     },
     {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
-      "excerpt": "",
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "url": "https://www.qbitai.com/2026/12/519737.html",
+      "excerpt": "一场AI之外的创业潮，已悄然展开",
       "src": "量子位",
-      "tag": "腾讯",
+      "tag": "融资",
       "cat": "tech"
     },
     {
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
-      "excerpt": "Adam之父也差点丢饭碗",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "excerpt": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
       "src": "量子位",
-      "tag": "行业动态",
+      "tag": "大模型",
       "cat": "tech"
     }
   ],
   "overview": {
     "tech": [
-      "孙正义",
-      "危如累卵",
-      "刘强东",
-      "张一鸣",
-      "王兴",
-      "QQ"
+      "AI",
+      "女股神",
+      "谁挣钱",
+      "谁得利",
+      "谁痛苦",
+      "亿是认缴"
     ],
     "app": [
-      "DeepSeek",
-      "API",
-      "RSI",
-      "openJiuwen",
-      "会思考",
-      "AI+"
+      "Agent",
+      "Personal",
+      "Claude",
+      "Code",
+      "RAG",
+      "Harness"
     ],
     "enterprise": [
+      "OpenAI",
       "AI",
-      "GPT-6.3",
-      "Astra",
-      "被逆向了",
-      "Agnes",
-      "MEET2027"
+      "旧时代密码告危",
+      "Ling-3.3-flash",
+      "Flash",
+      "蚂蚁百灵发布"
     ]
   },
   "hotwords": [
@@ -166,80 +166,80 @@ window.__NEWS_DATA__ = {
       "wt": 0.95
     },
     {
-      "w": "孙正义",
-      "wt": 0.5
+      "w": "Agent",
+      "wt": 0.57
     },
     {
-      "w": "危如累卵",
-      "wt": 0.5
+      "w": "OpenAI",
+      "wt": 0.57
     },
     {
-      "w": "刘强东",
-      "wt": 0.5
+      "w": "女股神",
+      "wt": 0.42
     },
     {
-      "w": "张一鸣",
-      "wt": 0.5
+      "w": "谁挣钱",
+      "wt": 0.42
     },
     {
-      "w": "王兴",
-      "wt": 0.5
+      "w": "谁得利",
+      "wt": 0.42
     },
     {
-      "w": "QQ",
-      "wt": 0.5
+      "w": "谁痛苦",
+      "wt": 0.42
     },
     {
-      "w": "地方国资",
-      "wt": 0.5
+      "w": "亿是认缴",
+      "wt": 0.42
     },
     {
-      "w": "加速布局商业航天",
-      "wt": 0.5
+      "w": "亿是计划",
+      "wt": 0.42
     },
     {
-      "w": "还在改写权力结构",
-      "wt": 0.5
+      "w": "Personal",
+      "wt": 0.42
     },
     {
-      "w": "做空多年",
-      "wt": 0.5
+      "w": "顶流直播网红",
+      "wt": 0.42
     },
     {
-      "w": "现在",
-      "wt": 0.5
+      "w": "集体退潮",
+      "wt": 0.42
     },
     {
-      "w": "RSI",
-      "wt": 0.5
+      "w": "哈佛最新研究",
+      "wt": 0.42
     },
     {
-      "w": "openJiuwen",
-      "wt": 0.5
+      "w": "看病最大的坑",
+      "wt": 0.42
     },
     {
-      "w": "会思考",
-      "wt": 0.5
+      "w": "Claude",
+      "wt": 0.42
     },
     {
-      "w": "AI+",
-      "wt": 0.5
+      "w": "Code",
+      "wt": 0.42
     },
     {
-      "w": "Vibe",
-      "wt": 0.5
+      "w": "RAG",
+      "wt": 0.42
     },
     {
-      "w": "Coding",
-      "wt": 0.5
+      "w": "Harness",
+      "wt": 0.42
     },
     {
-      "w": "对话北坡",
-      "wt": 0.5
+      "w": "暴论",
+      "wt": 0.42
     },
     {
-      "w": "DeepSeek",
-      "wt": 0.5
+      "w": "旧时代密码告危",
+      "wt": 0.42
     }
   ],
   "total": 16
