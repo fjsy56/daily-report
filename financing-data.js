@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-26 16:05",
- "total": 1350,
+ "updated": "2026-12-29 03:30",
+ "total": 1356,
  "industries": [
   "产业升级",
   "企业服务",
@@ -110,6 +110,92 @@ window.__FINANCING_DATA__ = {
   "黑龙江省"
  ],
  "list": [
+  {
+   "id": "4132017453445380",
+   "date": "2026-12-27",
+   "name": "淇嘉科技",
+   "desc": "仿生微器官开发商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "Pre-A轮",
+   "amount": "数千万人民币",
+   "investors": "华方资本、上海科创集团、闵金投",
+   "url": "https://pitchhub.36kr.com/project/4132017453445380",
+   "province": "江苏省"
+  },
+  {
+   "id": "2011627608819203",
+   "date": "2026-12-27",
+   "name": "好上好",
+   "desc": "电子元器件综合服务商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "定向增发",
+   "amount": "1.56亿人民币",
+   "investors": "诺德基金、瑞银集团、财通基金、国联资管、般胜投资、宁聚投资、博成基金、个人投资者",
+   "url": "https://pitchhub.36kr.com/project/2011627608819203",
+   "province": "广东省"
+  },
+  {
+   "id": "1818794746908801",
+   "date": "2026-12-27",
+   "name": "光舵微纳",
+   "desc": "微纳米压印设备及耗材研发生产商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "C轮",
+   "amount": "数亿人民币",
+   "investors": "中车资本、冯源资本",
+   "url": "https://pitchhub.36kr.com/project/1818794746908801",
+   "province": "江苏省"
+  },
+  {
+   "id": "4046343937237376",
+   "date": "2026-12-27",
+   "name": "微珩启元科技",
+   "desc": "一家专注于 3D 近存芯片设计的企业",
+   "industry": [
+    "通信/半导体",
+    "智能硬件"
+   ],
+   "round": "Pre-A轮",
+   "amount": "数亿人民币",
+   "investors": "头部存储供应商CVC、元璟资本、商汤国香资本、硅港资本",
+   "url": "https://pitchhub.36kr.com/project/4046343937237376",
+   "province": "上海市"
+  },
+  {
+   "id": "2540219994862984",
+   "date": "2026-12-27",
+   "name": "地平线",
+   "desc": "智驾科技头部企业",
+   "industry": [
+    "汽车出行",
+    "前沿技术"
+   ],
+   "round": "战略融资",
+   "amount": "7.8亿港元",
+   "investors": "比亚迪",
+   "url": "https://pitchhub.36kr.com/project/2540219994862984",
+   "province": "北京市"
+  },
+  {
+   "id": "2066609585602560",
+   "date": "2026-12-26",
+   "name": "惟景三维",
+   "desc": "三维数字化技术综合解决方案提供商",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "A轮",
+   "amount": "亿元级人民币",
+   "investors": "复星创富",
+   "url": "https://pitchhub.36kr.com/project/2066609585602560",
+   "province": "湖北省"
+  },
   {
    "id": "4129189240074503",
    "date": "2026-12-24",
