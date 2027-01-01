@@ -1,6 +1,6 @@
 window.__FINANCING_DATA__ = {
- "updated": "2026-12-29 19:52",
- "total": 1387,
+ "updated": "2027-01-01 17:58",
+ "total": 1403,
  "industries": [
   "产业升级",
   "企业服务",
@@ -112,6 +112,221 @@ window.__FINANCING_DATA__ = {
  ],
  "list": [
   {
+   "id": "1818753969115264",
+   "date": "2026-12-30",
+   "name": "宇隆光电",
+   "desc": "液晶显示控制板和光学膜研发生产商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "IPO",
+   "amount": "9.33亿人民币",
+   "investors": "公开发行",
+   "url": "https://pitchhub.36kr.com/project/1818753969115264",
+   "province": "重庆市"
+  },
+  {
+   "id": "3810682233484167",
+   "date": "2026-12-30",
+   "name": "灵境智源",
+   "desc": "自研具身智能算力底座，打造国产智脑系统",
+   "industry": [
+    "前沿技术",
+    "物联网/硬件"
+   ],
+   "round": "A轮",
+   "amount": "数亿人民币",
+   "investors": "国富融通、思脉产融、闵金投、广投集团、广西国控",
+   "url": "https://pitchhub.36kr.com/project/3810682233484167",
+   "province": "上海市"
+  },
+  {
+   "id": "3487929317881097",
+   "date": "2026-12-30",
+   "name": "流形空间",
+   "desc": "研发 AI 相关软件，提供信息技术咨询服务",
+   "industry": [
+    "企业服务",
+    "前沿技术"
+   ],
+   "round": "A轮",
+   "amount": "超3亿人民币",
+   "investors": "中关村科学城、北京信息产业发展基金、北京市人工智能产业投资基金、某上市公司、英诺天使基金、锦秋基金、同创伟业、达泰资本",
+   "url": "https://pitchhub.36kr.com/project/3487929317881097",
+   "province": "北京市"
+  },
+  {
+   "id": "1678353406456832",
+   "date": "2026-12-30",
+   "name": "嘉兴领科",
+   "desc": "新材料研发商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "B轮",
+   "amount": "数千万人民币",
+   "investors": "沃衍资本",
+   "url": "https://pitchhub.36kr.com/project/1678353406456832",
+   "province": "浙江省"
+  },
+  {
+   "id": "3183638813717768",
+   "date": "2026-12-30",
+   "name": "森奇新材",
+   "desc": "生物基新材料研发商",
+   "industry": [
+    "能源环保"
+   ],
+   "round": "B+轮",
+   "amount": "数千万人民币",
+   "investors": "深创投",
+   "url": "https://pitchhub.36kr.com/project/3183638813717768",
+   "province": "江苏省"
+  },
+  {
+   "id": "2081571158533639",
+   "date": "2026-12-30",
+   "name": "中科卫星",
+   "desc": "商业遥感卫星系统运营商",
+   "industry": [
+    "通信/半导体"
+   ],
+   "round": "A轮",
+   "amount": "超11亿人民币",
+   "investors": "中央金融企业建投投资、人保资本、中国移动、混改基金、国调基金、招证投资、招商致远资本、中船投资、山东省新动能基金、济南财金投资、济南高新科创投资集团、国元股投、合肥产投集团、合肥高投、四川发展、农银投资、成都交子产业基金、粤科金融集团、中科先行创投、博华产投",
+   "url": "https://pitchhub.36kr.com/project/2081571158533639",
+   "province": "山东省"
+  },
+  {
+   "id": "2181098351529093",
+   "date": "2026-12-30",
+   "name": "北启生物",
+   "desc": "药品生产制造商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "A轮",
+   "amount": "5.5亿人民币",
+   "investors": "松禾资本、中国诚通",
+   "url": "https://pitchhub.36kr.com/project/2181098351529093",
+   "province": "北京市"
+  },
+  {
+   "id": "1679722001027841",
+   "date": "2026-12-29",
+   "name": "芯天下",
+   "desc": "存储芯片方案提供商",
+   "industry": [
+    "先进制造"
+   ],
+   "round": "IPO",
+   "amount": "5.22亿港元",
+   "investors": "公开发行",
+   "url": "https://pitchhub.36kr.com/project/1679722001027841",
+   "province": "广东省"
+  },
+  {
+   "id": "2011454800561410",
+   "date": "2026-12-29",
+   "name": "清研电子",
+   "desc": "超级电容器研发商",
+   "industry": [
+    "前沿技术",
+    "智能硬件"
+   ],
+   "round": "A+轮",
+   "amount": "数亿人民币",
+   "investors": "朝希资本、深创投、经韬资本",
+   "url": "https://pitchhub.36kr.com/project/2011454800561410",
+   "province": "广东省"
+  },
+  {
+   "id": "1678299016492041",
+   "date": "2026-12-29",
+   "name": "八月瓜",
+   "desc": "技术转移公共服务平台",
+   "industry": [
+    "企业服务"
+   ],
+   "round": "C+轮",
+   "amount": "超亿人民币",
+   "investors": "具有国资背景的战略资本、地方产业基金、市场化专业机构",
+   "url": "https://pitchhub.36kr.com/project/1678299016492041",
+   "province": "北京市"
+  },
+  {
+   "id": "2091811782510213",
+   "date": "2026-12-28",
+   "name": "基诺厚普",
+   "desc": "一站式医药研发生产外包服务提供商",
+   "industry": [
+    "医疗健康"
+   ],
+   "round": "B轮",
+   "amount": "未透露",
+   "investors": "中小担创投、兴湘集团、邦勤资本、国聚创投",
+   "url": "https://pitchhub.36kr.com/project/2091811782510213",
+   "province": "福建省"
+  },
+  {
+   "id": "4132993520481029",
+   "date": "2026-12-28",
+   "name": "鹏城心维数字",
+   "desc": "深圳 AI 脑机正念调节终端商",
+   "industry": [
+    "前沿技术",
+    "工具软件"
+   ],
+   "round": "天使轮",
+   "amount": "未透露",
+   "investors": "香港心维全息科技管理有限公司",
+   "url": "https://pitchhub.36kr.com/project/4132993520481029",
+   "province": "广东省"
+  },
+  {
+   "id": "2144577505182980",
+   "date": "2026-12-28",
+   "name": "荣骏科技",
+   "desc": "出行工具控制系统研发服务商",
+   "industry": [
+    "汽车出行"
+   ],
+   "round": "B轮",
+   "amount": "数千万人民币",
+   "investors": "前海母基金",
+   "url": "https://pitchhub.36kr.com/project/2144577505182980",
+   "province": "江苏省"
+  },
+  {
+   "id": "3343536351852041",
+   "date": "2026-12-28",
+   "name": "蓝动精密",
+   "desc": "自主可控的国产化半导体设备核心部件",
+   "industry": [
+    "先进制造",
+    "通信/半导体"
+   ],
+   "round": "A++轮",
+   "amount": "未透露",
+   "investors": "智微资本",
+   "url": "https://pitchhub.36kr.com/project/3343536351852041",
+   "province": "广东省"
+  },
+  {
+   "id": "2015002030575367",
+   "date": "2026-12-28",
+   "name": "冠宇电池",
+   "desc": "电池制造商",
+   "industry": [
+    "传统制造"
+   ],
+   "round": "战略融资",
+   "amount": "10.6亿人民币",
+   "investors": "粤财创投、广东粤财信托、工银资本、兴银投资、中邮投资",
+   "url": "https://pitchhub.36kr.com/project/2015002030575367",
+   "province": "浙江省"
+  },
+  {
    "id": "1678216254518275",
    "date": "2026-12-28",
    "name": "M Stand",
@@ -197,6 +412,20 @@ window.__FINANCING_DATA__ = {
    "investors": "泉华Life",
    "url": "https://pitchhub.36kr.com/project/3194904377947392",
    "province": "北京市"
+  },
+  {
+   "id": "1678324883321864",
+   "date": "2026-12-27",
+   "name": "华西证券",
+   "desc": "综合性证券公司",
+   "industry": [
+    "金融"
+   ],
+   "round": "股权融资",
+   "amount": "未透露",
+   "investors": "金桂控股集团",
+   "url": "https://pitchhub.36kr.com/project/1678324883321864",
+   "province": "四川省"
   },
   {
    "id": "4132017453445380",
